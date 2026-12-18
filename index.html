@@ -1,0 +1,3344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Đề cương và bài test ôn tập kiểm tra cuối kỳ I môn Lịch sử 12 năm học 2026 – 2027 (chấm điểm thang 10)." />
+  <title>Lịch Sử 12 · Đề Cương &amp; Bài Test Cuối Kỳ I (2026–2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f4f3;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #f1eae8;
+      --bg-hover: #e8dedb;
+      --border: #e3d6d3;
+      --border-strong: #ccb9b4;
+      --text: #231416;
+      --text-secondary: #5c4347;
+      --text-muted: #826a6d;
+      --primary: #9f1239;
+      --primary-hover: #881337;
+      --primary-soft: #fce8ee;
+      --primary-text: #ffffff;
+      --accent: #d97706;
+      --accent-soft: #fef3c7;
+      --accent-border: #fcd34d;
+      --success: #059669;
+      --success-soft: #d1fae5;
+      --success-border: #6ee7b7;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --danger-border: #fca5a5;
+      --shadow-sm: 0 1px 2px rgba(35, 20, 22, 0.05), 0 1px 4px rgba(35, 20, 22, 0.03);
+      --shadow-md: 0 8px 24px -6px rgba(35, 20, 22, 0.09), 0 2px 6px rgba(35, 20, 22, 0.04);
+      --shadow-lg: 0 20px 44px -12px rgba(159, 18, 57, 0.18), 0 6px 16px rgba(35, 20, 22, 0.06);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --header-bg: rgba(247, 244, 243, 0.88);
+      --hero-grad-1: #881337;
+      --hero-grad-2: #7c2d12;
+      --hero-grad-3: #4c0519;
+      --table-stripe: #faf7f6;
+      --ring-track: #e8dcd9;
+    }
+
+    html.dark {
+      --bg: #110b0d;
+      --bg-elevated: #1b1215;
+      --bg-subtle: #25191d;
+      --bg-hover: #302025;
+      --border: #362429;
+      --border-strong: #4a3239;
+      --text: #f7ecee;
+      --text-secondary: #cfb5b9;
+      --text-muted: #9a7d82;
+      --primary: #fb7185;
+      --primary-hover: #fda4af;
+      --primary-soft: rgba(251, 113, 133, 0.14);
+      --primary-text: #2a0610;
+      --accent: #fbbf24;
+      --accent-soft: rgba(251, 191, 36, 0.14);
+      --accent-border: rgba(251, 191, 36, 0.35);
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.14);
+      --success-border: rgba(52, 211, 153, 0.36);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.14);
+      --danger-border: rgba(248, 113, 113, 0.38);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+      --shadow-md: 0 10px 26px -6px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 22px 48px -12px rgba(0, 0, 0, 0.58);
+      --header-bg: rgba(17, 11, 13, 0.86);
+      --hero-grad-1: #0b3a36;
+      --hero-grad-2: #0f2f2d;
+      --hero-grad-3: #0b1f1e;
+      --table-stripe: #15221f;
+      --ring-track: #20332f;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(159, 18, 57, 0.08), transparent 70%);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    html.dark body {
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(45, 212, 191, 0.09), transparent 70%);
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+    button { cursor: pointer; border: none; background: none; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      min-width: 0;
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(159, 18, 57, 0.28);
+    }
+    .brand-text { min-width: 0; }
+    .brand-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      gap: 4px;
+    }
+    .mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .mode-btn:hover { color: var(--text); background: var(--bg-hover); }
+    .mode-btn.active {
+      background: var(--primary);
+      color: var(--primary-text);
+      box-shadow: 0 4px 12px rgba(159, 18, 57, 0.25);
+    }
+    html.dark .mode-btn.active {
+      box-shadow: 0 4px 14px rgba(45, 212, 191, 0.25);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      display: grid;
+      place-items: center;
+      transition: all 0.18s ease;
+    }
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: var(--border-strong);
+      background: var(--bg-subtle);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 24px 20px 80px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      padding: 32px 34px;
+      color: #f0fdfa;
+      background: linear-gradient(135deg, var(--hero-grad-1) 0%, var(--hero-grad-2) 55%, var(--hero-grad-3) 100%);
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hero-topo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.14;
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ccfbf1;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.45rem, 3vw, 2.15rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: #d5f3ef;
+      max-width: 650px;
+      line-height: 1.55;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(84px, 1fr));
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      border-radius: 14px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .stat-val {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    .stat-lbl {
+      font-size: 0.72rem;
+      color: #b7ebe4;
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    /* Views */
+    .view-panel { display: none; animation: fadeUp 0.26s ease; }
+    .view-panel.active { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Toolbars */
+    .toolbar {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 250px;
+      min-width: 200px;
+    }
+    .search-wrap svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      outline: none;
+      font-size: 0.9rem;
+      transition: all 0.18s ease;
+    }
+    .search-input:focus {
+      border-color: var(--primary);
+      background: var(--bg-elevated);
+      box-shadow: 0 0 0 3px var(--primary-soft);
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .chip:hover { color: var(--text); border-color: var(--border-strong); }
+    .chip.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .chip.amber.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 11px;
+      font-size: 0.87rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-text);
+      box-shadow: 0 4px 12px rgba(159, 18, 57, 0.22);
+    }
+    .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); }
+    .btn-outline {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-outline:hover { background: var(--bg-subtle); }
+    .btn-danger {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+    .btn-danger:hover { filter: brightness(0.96); }
+    .btn-sm { padding: 7px 12px; font-size: 0.81rem; border-radius: 9px; }
+
+    /* Section Headers */
+    .section-block { margin-bottom: 30px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .section-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .section-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Question Cards */
+    .q-list { display: flex; flex-direction: column; gap: 14px; }
+    .q-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      scroll-margin-top: 90px;
+    }
+    .q-card:hover { border-color: var(--border-strong); }
+    .q-card.is-correct { border-color: var(--success-border); background: linear-gradient(to right, var(--success-soft), var(--bg-elevated) 24px); }
+    .q-card.is-wrong { border-color: var(--danger-border); background: linear-gradient(to right, var(--danger-soft), var(--bg-elevated) 24px); }
+    .q-card.is-partial { border-color: var(--accent-border); background: linear-gradient(to right, var(--accent-soft), var(--bg-elevated) 24px); }
+
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .q-stem-wrap { flex: 1; min-width: 0; }
+    .q-tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 7px;
+    }
+    .q-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 7px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      background: var(--primary-soft);
+      color: var(--primary);
+      letter-spacing: 0.01em;
+    }
+    .badge-edited {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 7px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .badge-status.correct { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
+    .badge-status.wrong { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-border); }
+    .badge-status.partial { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
+    .badge-status.skipped { background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border); }
+
+    .q-text {
+      margin: 0;
+      font-size: 0.99rem;
+      font-weight: 600;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .q-intro {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 2px 0 6px;
+    }
+    .q-passage {
+      background: var(--bg-subtle);
+      border-left: 3.5px solid var(--primary);
+      border-radius: 0 11px 11px 0;
+      padding: 13px 16px;
+      margin: 8px 0 12px;
+      font-size: 0.93rem;
+      line-height: 1.62;
+      color: var(--text-secondary);
+    }
+    .q-source {
+      font-size: 0.78rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin: 6px 0 10px;
+      text-align: right;
+    }
+
+    /* Data Tables */
+    .table-card {
+      margin: 10px 0 6px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg-elevated);
+    }
+    .table-caption {
+      padding: 10px 14px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+    .table-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .table-unit {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-top: 2px;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 420px;
+      font-size: 0.88rem;
+    }
+    table.data-table th,
+    table.data-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+    table.data-table th:last-child,
+    table.data-table td:last-child { border-right: none; }
+    table.data-table tr:last-child td { border-bottom: none; }
+    table.data-table thead th {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 800;
+    }
+    table.data-table tbody tr:nth-child(even) { background: var(--table-stripe); }
+    table.data-table tbody td:first-child {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text);
+      min-width: 170px;
+    }
+    table.data-table.center-all tbody td:first-child {
+      text-align: center;
+      min-width: auto;
+    }
+
+    /* MCQ Options */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      text-align: left;
+      font-size: 0.92rem;
+      line-height: 1.48;
+      color: var(--text);
+      transition: all 0.16s ease;
+    }
+    button.opt:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--bg-subtle);
+      transform: translateY(-1px);
+    }
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-weight: 800;
+      font-size: 0.83rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      transition: all 0.16s ease;
+    }
+    .opt.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .opt.selected .opt-letter {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+    .opt.correct {
+      border-color: var(--success);
+      background: var(--success-soft);
+      font-weight: 600;
+    }
+    .opt.correct .opt-letter {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+    .opt.wrong {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+    .opt.wrong .opt-letter {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+    .opt-end {
+      margin-left: auto;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding-left: 6px;
+      flex-shrink: 0;
+    }
+
+    /* True / False Statements */
+    .tf-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 12px;
+    }
+    .tf-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elevated);
+      transition: all 0.16s ease;
+    }
+    .tf-row.correct { border-color: var(--success-border); background: var(--success-soft); }
+    .tf-row.wrong { border-color: var(--danger-border); background: var(--danger-soft); }
+    .tf-stmt {
+      flex: 1;
+      font-size: 0.93rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .tf-label {
+      font-weight: 800;
+      color: var(--primary);
+      margin-right: 4px;
+    }
+    .tf-actions {
+      display: inline-flex;
+      gap: 6px;
+      flex-shrink: 0;
+      align-items: center;
+    }
+    .tf-btn {
+      padding: 6px 13px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      transition: all 0.15s ease;
+      min-width: 60px;
+    }
+    .tf-btn:hover:not(:disabled) { border-color: var(--primary); color: var(--text); }
+    .tf-btn.sel-true {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+    .tf-btn.sel-false {
+      background: var(--text);
+      color: var(--bg-elevated);
+      border-color: var(--text);
+    }
+    .tf-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .tf-pill.true { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
+    .tf-pill.false { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-border); }
+    .tf-pill.neutral { background: var(--bg-subtle); color: var(--text-muted); border: 1px solid var(--border); }
+
+    /* Short Answer */
+    .short-ans-box {
+      margin-top: 12px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 10px 16px;
+    }
+    .short-ans-value {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .short-ans-exp {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      flex: 1 1 260px;
+    }
+    .short-input-row {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .short-input {
+      flex: 0 1 220px;
+      min-width: 150px;
+      padding: 11px 14px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-elevated);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      outline: none;
+      transition: all 0.16s ease;
+    }
+    .short-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-soft);
+    }
+    .short-input.correct { border-color: var(--success); background: var(--success-soft); }
+    .short-input.wrong { border-color: var(--danger); background: var(--danger-soft); }
+    .short-unit {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+    .short-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      width: 100%;
+    }
+    .q-note {
+      margin-top: 10px;
+      padding: 9px 13px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      font-size: 0.82rem;
+      color: var(--text);
+      line-height: 1.48;
+    }
+    .q-note strong { color: var(--accent); }
+
+    /* Hidden answers mode on outline */
+    .answers-hidden .ans-reveal { display: none !important; }
+    .answers-hidden .opt.correct {
+      border-color: var(--border);
+      background: var(--bg-elevated);
+      font-weight: 400;
+    }
+    .answers-hidden .opt.correct .opt-letter {
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border-color: var(--border);
+    }
+    .answers-hidden .opt.correct .opt-end { display: none; }
+    .answers-hidden .tf-row.correct,
+    .answers-hidden .tf-row.wrong {
+      border-color: var(--border);
+      background: var(--bg-elevated);
+    }
+
+    /* Test Layout with Sidebar */
+    .test-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 22px;
+      align-items: start;
+    }
+    .test-sidebar {
+      position: sticky;
+      top: 78px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .side-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .side-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text);
+    }
+    .timer-display {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-align: center;
+      padding: 10px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+    .timer-display.urgent {
+      background: var(--danger-soft);
+      color: var(--danger);
+      animation: pulse 1.2s ease infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.72; }
+    }
+    .progress-bar-bg {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #0f766e, #14b8a6);
+      transition: width 0.25s ease;
+    }
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .nav-group-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin: 10px 0 6px;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+    .nav-grid.wide { grid-template-columns: repeat(5, 1fr); }
+    .nav-dot {
+      height: 29px;
+      border-radius: 7px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      transition: all 0.14s ease;
+      display: grid;
+      place-items: center;
+    }
+    .nav-dot:hover { border-color: var(--primary); color: var(--text); }
+    .nav-dot.done {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .nav-dot.res-correct {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+    .nav-dot.res-wrong {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+    .nav-dot.res-partial {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .nav-dot.res-skipped {
+      background: var(--bg-subtle);
+      border-color: var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    /* Setup Strip */
+    .test-setup {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .setup-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+    .setup-select {
+      padding: 7px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      font-size: 0.83rem;
+      font-weight: 600;
+      outline: none;
+    }
+
+    /* Results Hero Card */
+    .result-card {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+      animation: fadeUp 0.35s ease;
+    }
+    .result-top {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .score-ring-wrap {
+      position: relative;
+      width: 146px;
+      height: 146px;
+      flex-shrink: 0;
+      margin: 0 auto;
+    }
+    .score-ring-wrap svg { transform: rotate(-90deg); width: 146px; height: 146px; }
+    .score-ring-bg { fill: none; stroke: var(--ring-track); stroke-width: 12; }
+    .score-ring-fg {
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 12;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .score-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .score-num {
+      font-size: 2.15rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--text);
+    }
+    .score-max {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .result-summary { flex: 1 1 280px; }
+    .result-rank {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 800;
+      background: var(--primary-soft);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .result-summary h2 {
+      margin: 0 0 6px;
+      font-size: 1.4rem;
+      font-weight: 800;
+    }
+    .result-summary p {
+      margin: 0 0 16px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .breakdown-box {
+      padding: 14px 15px;
+      border-radius: 13px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+    }
+    .breakdown-box .b-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .breakdown-box .b-score {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 4px 0 2px;
+    }
+    .breakdown-box .b-sub {
+      font-size: 0.79rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    /* Quick Answer Key Matrix on Outline */
+    .quick-key-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .quick-key-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--text);
+      background: var(--bg-subtle);
+    }
+    .quick-key-toggle:hover { background: var(--bg-hover); }
+    .quick-key-body {
+      padding: 16px 18px;
+      display: none;
+    }
+    .quick-key-body.open { display: block; }
+    .mini-key-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .mini-key {
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      text-align: center;
+      font-weight: 700;
+    }
+    .mini-key.edited { background: var(--accent-soft); border-color: var(--accent-border); }
+    .mini-key span { color: var(--primary); margin-left: 3px; }
+
+    /* Empty / Filter States */
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px dashed var(--border-strong);
+      color: var(--text-muted);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 20, 18, 0.56);
+      backdrop-filter: blur(4px);
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      animation: fadeUp 0.2s ease;
+    }
+    .modal h3 { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; }
+    .modal p { margin: 0 0 18px; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+
+    /* Floating Mobile Submit Bar */
+    .mobile-submit-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 55;
+      padding: 10px 16px;
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Back to Top */
+    .fab-top {
+      position: fixed;
+      right: 18px;
+      bottom: 22px;
+      z-index: 50;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: var(--primary-text);
+      box-shadow: var(--shadow-md);
+      display: none;
+      place-items: center;
+      transition: transform 0.2s ease;
+    }
+    .fab-top.show { display: grid; }
+    .fab-top:hover { transform: translateY(-3px); }
+
+    /* Confetti canvas */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 200;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg-elevated);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.24s ease;
+      z-index: 150;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Footer */
+    footer {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .test-layout { grid-template-columns: 1fr; }
+      .test-sidebar { position: static; order: -1; }
+      .hero-stats { grid-template-columns: repeat(4, 1fr); width: 100%; }
+      .mobile-submit-bar.active { display: flex; }
+      .fab-top { bottom: 72px; }
+    }
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; }
+      .mode-switch { width: 100%; order: 3; }
+      .mode-btn { flex: 1; justify-content: center; padding: 8px 10px; font-size: 0.82rem; }
+      .container { padding: 16px 14px 96px; }
+      .hero { padding: 22px 20px; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .options-grid { grid-template-columns: 1fr; }
+      .tf-row { flex-direction: column; align-items: stretch; gap: 10px; }
+      .tf-actions { justify-content: flex-end; }
+      .breakdown-grid { grid-template-columns: 1fr; }
+      .q-card { padding: 16px; }
+    }
+
+    /* Print Styles */
+    @media print {
+      .topbar, .toolbar, .test-sidebar, .mobile-submit-bar, .fab-top, .toast, #confetti-canvas, .quick-key-panel { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .hero { background: #9f1239 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; box-shadow: none; }
+      .q-card { break-inside: avoid; box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+      .container { max-width: 100%; padding: 0; }
+    }
+
+    /* History-specific polish */
+    .q-explain {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--primary);
+      font-size: 0.85rem;
+      line-height: 1.56;
+      color: var(--text-secondary);
+    }
+    .q-explain strong { color: var(--primary); }
+    .answers-hidden .q-explain,
+    .answers-hidden .tf-explain { display: none; }
+    .tf-row-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .tf-explain {
+      margin: -2px 0 6px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      border-left: 3px solid var(--border-strong);
+      font-size: 0.81rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    .tf-explain.exp-true { border-left-color: var(--success); }
+    .tf-explain.exp-false { border-left-color: var(--danger); }
+    .cheatsheet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .cs-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+    .cs-card h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .cs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.83rem;
+      line-height: 1.48;
+      color: var(--text-secondary);
+    }
+    .cs-list li {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .cs-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .cs-date {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .q-passage-text { white-space: pre-line; }
+    @media (max-width: 780px) {
+      .cheatsheet-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .q-explain, .tf-explain { background: #f8fafc !important; border-color: #cbd5e1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" id="brandHome">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"/>
+            <path d="M5 21V10"/>
+            <path d="M19 21V10"/>
+            <path d="M9 21v-6a3 3 0 0 1 6 0v6"/>
+            <path d="M2 10l10-6 10 6z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Lịch Sử 12 · Cuối Kỳ I</div>
+          <div class="brand-sub">Năm học 2026 – 2027 · Đề cương &amp; Phòng thi</div>
+        </div>
+      </a>
+
+      <nav class="mode-switch" role="tablist" aria-label="Chọn chế độ">
+        <button class="mode-btn active" id="tabOutline" role="tab" aria-selected="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          Đề cương &amp; Đáp án
+        </button>
+        <button class="mode-btn" id="tabTest" role="tab" aria-selected="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Làm bài test (10đ)
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnPrint" title="In hoặc lưu PDF" aria-label="In trang">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="btnTheme" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <section class="hero">
+      <svg class="hero-topo" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 270 L1020 270" fill="none" stroke="#fff" stroke-width="1"/>
+        <path d="M-20 230 C 200 175, 420 260, 640 165 S 900 110, 1020 150" fill="none" stroke="#fff" stroke-width="1.3"/>
+        <path d="M-20 185 C 190 120, 410 210, 640 120 S 890 65, 1020 105" fill="none" stroke="#fff" stroke-width="1.1"/>
+        <circle cx="845" cy="195" r="145" fill="none" stroke="#fff" stroke-width="1.1"/>
+        <circle cx="845" cy="195" r="95" fill="none" stroke="#fff" stroke-width="0.9"/>
+        <circle cx="845" cy="195" r="45" fill="none" stroke="#fff" stroke-width="0.8"/>
+      </svg>
+      <div class="hero-content">
+        <div>
+          <div class="hero-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Ôn thi chuẩn học kỳ I · 2026 – 2027
+          </div>
+          <h1>Đề Cương Kiểm Tra Cuối Kỳ I<br />Môn Lịch Sử 12</h1>
+          <p>Đầy đủ toàn bộ <strong>40 câu trắc nghiệm</strong> và <strong>6 câu Đúng/Sai (24 ý)</strong> kèm đoạn tư liệu SGK KNTT &amp; CTST và giải thích ngắn gọn từng câu (giai đoạn 1945 – 1975). Chuyển qua tab <strong>Làm bài test</strong> để tự kiểm tra chấm điểm thang 10 và lọc lại ngay các câu sai.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-pill"><div class="stat-val mono">40</div><div class="stat-lbl">Nhiều lựa chọn</div></div>
+          <div class="stat-pill"><div class="stat-val mono">6</div><div class="stat-lbl">Câu Đúng/Sai</div></div>
+          <div class="stat-pill"><div class="stat-val mono">24</div><div class="stat-lbl">Tổng ý Đ/S</div></div>
+          <div class="stat-pill"><div class="stat-val mono">10</div><div class="stat-lbl">Điểm tối đa</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 1: OUTLINE WITH ANSWERS -->
+    <section id="viewOutline" class="view-panel active">
+      <!-- Quick Answer Matrix -->
+      <div class="quick-key-panel">
+        <button class="quick-key-toggle" id="quickKeyToggle" type="button" aria-expanded="false">
+          <span>📋 Bảng đáp án tra cứu nhanh (40 câu Phần I + 6 câu Phần II)</span>
+          <span id="quickKeyArrow">▼</span>
+        </button>
+        <div class="quick-key-body" id="quickKeyBody"></div>
+      </div>
+
+      <!-- Quick Timeline & Comparison Sheet -->
+      <div class="quick-key-panel">
+        <button class="quick-key-toggle" id="cheatSheetToggle" type="button" aria-expanded="false">
+          <span>🧭 Mốc thời gian &amp; Bảng so sánh trọng tâm (1945 – 1975)</span>
+          <span id="cheatSheetArrow">▼</span>
+        </button>
+        <div class="quick-key-body" id="cheatSheetBody">
+          <div class="cheatsheet-grid">
+            <div class="cs-card">
+              <h4>🗓️ Chống Pháp (1945 – 1954)</h4>
+              <ul class="cs-list">
+                <li><span class="cs-date">15/8/1945</span><span>Nhật đầu hàng Đồng minh → “Thời cơ ngàn năm có một”.</span></li>
+                <li><span class="cs-date">30/8/1945</span><span>Vua Bảo Đại thoái vị → Chế độ phong kiến sụp đổ hoàn toàn.</span></li>
+                <li><span class="cs-date">23/9/1945</span><span>Pháp đánh úp trụ sở UB hành chính Nam Bộ (mở đầu xâm lược lần 2).</span></li>
+                <li><span class="cs-date">6/3/1946</span><span>Ký Hiệp định Sơ bộ → Phân hóa kẻ thù, tranh thủ thời gian chuẩn bị.</span></li>
+                <li><span class="cs-date">19/12/1946</span><span>Lời kêu gọi toàn quốc kháng chiến.</span></li>
+                <li><span class="cs-date">Thu–đông 1947</span><span><strong>Việt Bắc</strong> → Phá sản “đánh nhanh thắng nhanh”.</span></li>
+                <li><span class="cs-date">Thu–đông 1950</span><span><strong>Biên Giới</strong> → Giành quyền chủ động chiến trường chính Bắc Bộ.</span></li>
+                <li><span class="cs-date">2/1951</span><span><strong>Đại hội II</strong> → Đưa Đảng ra công khai (Đảng Lao động Việt Nam).</span></li>
+                <li><span class="cs-date">3/1951</span><span>Mặt trận Liên Việt (VN) &amp; Liên minh nhân dân Việt – Miên – Lào.</span></li>
+                <li><span class="cs-date">5/1953</span><span>Kế hoạch <strong>Na-va</strong> → “Kết thúc chiến tranh trong danh dự” (18 tháng).</span></li>
+                <li><span class="cs-date">13/3–7/5/1954</span><span><strong>Điện Biên Phủ</strong> (3 đợt) → Quyết định thắng lợi Hội nghị Giơ-ne-vơ.</span></li>
+              </ul>
+            </div>
+            <div class="cs-card">
+              <h4>🗓️ Chống Mỹ (1954 – 1975)</h4>
+              <ul class="cs-list">
+                <li><span class="cs-date">1954–1956</span><span>Miền Bắc cải cách ruộng đất (“người cày có ruộng”).</span></li>
+                <li><span class="cs-date">1954–1959</span><span>Miền Nam đấu tranh chính trị đòi thi hành Hiệp định Giơ-ne-vơ.</span></li>
+                <li><span class="cs-date">1/1959</span><span><strong>Nghị quyết 15</strong> → Để nhân dân miền Nam dùng bạo lực cách mạng.</span></li>
+                <li><span class="cs-date">1959–1960</span><span><strong>Đồng khởi</strong> → Lung lay tận gốc chính quyền Ngô Đình Diệm.</span></li>
+                <li><span class="cs-date">9/1960</span><span><strong>Đại hội III</strong> → Miền Bắc quyết định nhất; miền Nam quyết định trực tiếp.</span></li>
+                <li><span class="cs-date">1/1963</span><span><strong>Ấp Bắc</strong> (thắng lợi quân sự chống “Chiến tranh đặc biệt”).</span></li>
+                <li><span class="cs-date">1964–1965</span><span><strong>Bình Giã</strong> → Đánh bại “trực thăng vận, thiết xa vận”.</span></li>
+                <li><span class="cs-date">8/1965</span><span><strong>Vạn Tường</strong> → Mở đầu thắng lợi chống “Chiến tranh cục bộ”.</span></li>
+                <li><span class="cs-date">Xuân 1968</span><span><strong>Mậu Thân</strong> → Buộc Mỹ ngồi vào bàn đàm phán Paris.</span></li>
+                <li><span class="cs-date">1972</span><span>Tiến công chiến lược 1972 &amp; “Điện Biên Phủ trên không” (12/1972).</span></li>
+                <li><span class="cs-date">1/1973</span><span>Hiệp định Paris → Mỹ rút hết quân viễn chinh khỏi miền Nam.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="table-card" style="margin-bottom:12px;">
+            <div class="table-caption">
+              <div class="table-title">So sánh 4 chiến lược chiến tranh của Mỹ ở miền Nam (1954 – 1973)</div>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Chiến lược</th>
+                    <th>Thời gian</th>
+                    <th>Lực lượng / Âm mưu chính</th>
+                    <th>Chiến thuật tiêu biểu</th>
+                    <th>Thắng lợi đánh bại</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Đơn phương</strong></td><td>1954–1960</td><td>Chính quyền Ngô Đình Diệm, thuộc địa kiểu mới</td><td>Tố cộng, diệt cộng; Luật 10/59</td><td><strong>Đồng khởi</strong> (1959–1960)</td></tr>
+                  <tr><td><strong>Đặc biệt</strong></td><td>1961–1965</td><td>Quân đội Sài Gòn + cố vấn, vũ khí Mỹ (“người Việt đánh người Việt”)</td><td>Trực thăng vận, thiết xa vận, Ấp chiến lược</td><td><strong>Ấp Bắc</strong>, <strong>Bình Giã</strong>, Đồng Xoài</td></tr>
+                  <tr><td><strong>Cục bộ</strong></td><td>1965–1968</td><td>Quân viễn chinh Mỹ trực tiếp giữ vai trò chủ yếu</td><td>Hai gọng kìm <strong>“tìm diệt”</strong> và <strong>“bình định”</strong></td><td><strong>Vạn Tường</strong>, <strong>Mậu Thân</strong> (1968)</td></tr>
+                  <tr><td><strong>Việt Nam hóa</strong></td><td>1969–1973</td><td>Rút dần quân Mỹ, dùng quân đội Sài Gòn làm lực lượng chính</td><td>Bình định lấn chiếm, mở rộng Đông Dương</td><td><strong>Tiến công 1972</strong>, “ĐBP trên không”</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div class="table-caption">
+              <div class="table-title">So sánh nhanh: Điện Biên Phủ (1954) vs Hồ Chí Minh (1975)</div>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Tiêu chí</th><th>Điện Biên Phủ (1954)</th><th>Hồ Chí Minh (1975)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Điểm giống</strong></td><td colspan="2">Đều là trận quyết chiến chiến lược cuối cùng; <strong>huy động tối đa lực lượng</strong> cả nước.</td></tr>
+                  <tr><td><strong>Phương châm</strong></td><td>“Đánh chắc, tiến chắc” (3 đợt).</td><td>“Thần tốc, táo bạo, bất ngờ, chắc thắng”.</td></tr>
+                  <tr><td><strong>Không quân ta</strong></td><td>Chưa có tham chiến.</td><td>Có sự phối hợp (sân bay Tân Sơn Nhất).</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outline Toolbar -->
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" id="outlineSearch" placeholder="Tìm từ khóa (vd: Na-va, Ấp Bắc, Giơ-ne-vơ, Nghị quyết 15, Mậu Thân...)" />
+        </div>
+        <div class="chip-group" id="outlineFilters">
+          <button class="chip active" data-filter="all">Tất cả (46)</button>
+          <button class="chip" data-filter="mcq">I. Trắc nghiệm (40)</button>
+          <button class="chip" data-filter="tf">II. Đúng/Sai (6)</button>
+        </div>
+        <button class="btn btn-outline btn-sm" id="btnToggleOutlineAns" type="button">
+          👁 Ẩn đáp án để tự dò
+        </button>
+      </div>
+
+      <div id="outlineContent"></div>
+    </section>
+
+    <!-- VIEW 2: TEST MODE -->
+    <section id="viewTest" class="view-panel">
+      <div class="test-setup" id="testSetupBar">
+        <div class="setup-group">
+          <span>⏱ Đồng hồ:</span>
+          <select class="setup-select" id="timerSelect">
+            <option value="0">Không giới hạn</option>
+            <option value="45">45 phút</option>
+            <option value="50">50 phút</option>
+            <option value="60">60 phút</option>
+          </select>
+          <button class="btn btn-outline btn-sm" id="btnStartTimer" type="button">Bắt đầu đếm giờ</button>
+        </div>
+        <div class="setup-group">
+          <span>⚖️ Chấm Đúng/Sai:</span>
+          <select class="setup-select" id="tfScoringSelect">
+            <option value="graduated">Chuẩn GDPT 2018 (10-25-50-100%)</option>
+            <option value="equal">Chia đều từng ý (25% / ý)</option>
+          </select>
+        </div>
+        <div class="setup-group">
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" id="shuffleOptsCheck" />
+            <span>Xáo trộn đáp án A/B/C/D</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="resultContainer" style="display:none;"></div>
+
+      <div class="test-layout">
+        <div id="testQuestionsWrap"></div>
+
+        <aside class="test-sidebar">
+          <div class="side-card">
+            <div class="side-title">
+              <span id="sidebarStatusTitle">Phiếu làm bài</span>
+              <span class="mono" style="font-size:0.78rem;color:var(--primary);" id="sidebarScoreChip">Thang 10đ</span>
+            </div>
+            <div class="timer-display mono" id="timerDisplay" style="display:none;">00:00</div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="progressBarFill"></div>
+            </div>
+            <div class="progress-meta">
+              <span id="progressCount">Đã làm 0/46 câu</span>
+              <span id="progressPct" class="mono">0%</span>
+            </div>
+
+            <div class="nav-group-label">I. Nhiều lựa chọn (4,0đ)</div>
+            <div class="nav-grid" id="navGridMcq"></div>
+
+            <div class="nav-group-label">II. Đúng / Sai (6,0đ)</div>
+            <div class="nav-grid wide" id="navGridTf"></div>
+
+            <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;">
+              <button class="btn btn-primary" id="btnSubmitTest" type="button" style="width:100%;">
+                Nộp bài &amp; Chấm điểm
+              </button>
+              <button class="btn btn-outline btn-sm" id="btnResetTest" type="button" style="width:100%;">
+                Làm lại từ đầu
+              </button>
+            </div>
+          </div>
+
+          <div class="side-card" style="font-size:0.8rem;color:var(--text-secondary);line-height:1.5;">
+            <strong style="color:var(--text);display:block;margin-bottom:5px;">Cấu trúc điểm (tổng 10,0 điểm)</strong>
+            • <strong>Phần I (40 câu):</strong> 4,00 điểm (0,10đ/câu)<br />
+            • <strong>Phần II (6 câu):</strong> 6,00 điểm (tối đa 1,00đ/câu)<br />
+            <span style="display:block;margin-top:6px;color:var(--text-muted);">Chấm lũy tiến Phần II chuẩn GDPT 2018: đúng 1 ý = 0,1đ · 2 ý = 0,25đ · 3 ý = 0,5đ · 4 ý = 1,0đ. Bài làm được tự động lưu trên trình duyệt.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-submit-bar" id="mobileSubmitBar">
+    <div style="font-size:0.84rem;font-weight:700;">
+      <span id="mobileProgText">0/46 câu</span>
+      <span id="mobileTimerText" class="mono" style="margin-left:8px;color:var(--primary);display:none;"></span>
+    </div>
+    <button class="btn btn-primary btn-sm" id="btnSubmitMobile" type="button">Nộp bài</button>
+  </div>
+
+  <button class="fab-top" id="fabTop" aria-label="Lên đầu trang" title="Lên đầu trang">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="modal-backdrop" id="confirmModal">
+    <div class="modal">
+      <h3 id="modalTitle">Xác nhận nộp bài?</h3>
+      <p id="modalDesc">Bạn vẫn còn câu chưa trả lời.</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" id="modalCancel" type="button">Quay lại làm tiếp</button>
+        <button class="btn btn-primary" id="modalConfirm" type="button">Vẫn nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    Tổng hợp từ <strong>Đề cương ôn tập Lịch sử HK I lớp 12 (2026 – 2027)</strong> · Kèm đáp án &amp; giải thích tham khảo SGK KNTT/CTST · Sẵn sàng triển khai trên GitHub Pages.
+  </footer>
+
+  <script>
+    const QUIZ_DATA = {
+  "mcq": [
+    {
+      "id": 1,
+      "question": "Thời cơ của Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam được xác định trong khoảng thời gian từ khi",
+      "options": [
+        "Nhật đảo chính Pháp đến trước khi quân Đồng minh vào Đông Dương.",
+        "Mỹ tuyên chiến với Nhật đến trước khi quân Đồng minh vào Đông Dương.",
+        "Nhật đảo chính Pháp đến sau khi quân Đồng minh vào Đông Dương.",
+        "Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương."
+      ],
+      "answer": 3,
+      "explanation": "“Thời cơ ngàn năm có một” của Tổng khởi nghĩa tháng Tám 1945 kéo dài từ khi Nhật tuyên bố đầu hàng Đồng minh (15/8/1945) đến trước khi quân Đồng minh tiến vào Đông Dương giải giáp quân Nhật (đầu tháng 9/1945)."
+    },
+    {
+      "id": 2,
+      "question": "Sự kiện nào dưới đây đánh dấu chế độ phong kiến ở Việt Nam đã sụp đổ hoàn toàn?",
+      "options": [
+        "Giành được chính quyền ở Hà Nội.",
+        "Vua Bảo Đại đã tuyên bố thoái vị.",
+        "Khởi nghĩa thắng lợi trong cả nước.",
+        "Hồ Chí Minh đọc Tuyên ngôn Độc lập."
+      ],
+      "answer": 1,
+      "explanation": "Ngày 30/8/1945, vua Bảo Đại tuyên bố thoái vị tại Huế và trao ấn kiếm cho đại diện Chính phủ lâm thời, đánh dấu chế độ phong kiến (quân chủ) ở Việt Nam sụp đổ hoàn toàn."
+    },
+    {
+      "id": 3,
+      "question": "Thắng lợi nào của nhân dân Việt Nam đã góp phần xóa bỏ chủ nghĩa phát xít trên thế giới?",
+      "options": [
+        "Cách mạng tháng Tám năm 1945.",
+        "Hiệp định Giơ-ne-vơ được ký.",
+        "Hiệp định Paris được ký kết.",
+        "Chính quyền Xô viết thành lập."
+      ],
+      "answer": 0,
+      "explanation": "Cách mạng tháng Tám năm 1945 lật đổ ách thống trị của phát xít Nhật ở Việt Nam, góp phần vào thắng lợi chung của nhân loại chống chủ nghĩa phát xít trong Chiến tranh thế giới thứ hai."
+    },
+    {
+      "id": 4,
+      "question": "Một trong những bài học được rút ra từ Cách mạng tháng Tám năm 1945 có ý nghĩa quan trọng trong công cuộc xây dựng và phát triển đất nước hiện nay là",
+      "options": [
+        "Tận dụng, phát huy truyền thống đoàn kết của nhân dân ba nước Đông Dương.",
+        "Kết hợp xây dựng lực lượng vũ trang với sức mạnh của lực lượng quốc tế.",
+        "Cần dự đoán chính xác và nhanh chóng nắm bắt thời cơ để giành thắng lợi.",
+        "Linh hoạt, quyết đoán trong việc kết hợp các hình thức đấu tranh ngoại giao."
+      ],
+      "answer": 2,
+      "explanation": "Bài học dự đoán chính xác tình hình, nhạy bén chớp thời cơ của Cách mạng tháng Tám 1945 vẫn giữ nguyên giá trị trong công cuộc xây dựng, đổi mới và hội nhập hiện nay."
+    },
+    {
+      "id": 5,
+      "question": "Một trong những nội dung của tình hình thế giới khi cuộc kháng chiến chống Pháp (1945 – 1954) của nhân dân Việt Nam nổ ra là",
+      "options": [
+        "Hệ thống xã hội chủ nghĩa đang hình thành.",
+        "Cách mạng Cuba đã giành được thắng lợi.",
+        "Xu thế hòa hoãn Đông – Tây đã xuất hiện.",
+        "Chiến lược toàn cầu của Mỹ đang thất bại."
+      ],
+      "answer": 0,
+      "explanation": "Sau Chiến tranh thế giới thứ hai (1945), hệ thống xã hội chủ nghĩa đang hình thành. Cách mạng Cuba thắng lợi năm 1959; xu thế hòa hoãn Đông – Tây xuất hiện từ đầu thập niên 1970."
+    },
+    {
+      "id": 6,
+      "question": "Một trong những khó khăn, thử thách mà cách mạng Việt Nam phải đương đầu sau thắng lợi của Cách mạng tháng Tám (1945) là",
+      "options": [
+        "Các nước đế quốc bao vây, cấm vận kinh tế.",
+        "Những hậu quả nặng nề của chiến tranh để lại.",
+        "Quân đội các nước Đồng minh lũ lượt kéo vào.",
+        "Quân Tưởng hỗ trợ cho Pháp đánh Nam Bộ."
+      ],
+      "answer": 2,
+      "explanation": "Khớp trực tiếp tư liệu SGK KNTT Lịch sử 12, tr. 38: dưới danh nghĩa giải giáp quân Nhật, quân đội các nước Đồng minh kéo vào (Bắc vĩ tuyến 16: quân Trung Hoa Dân quốc; Nam vĩ tuyến 16: quân Anh hỗ trợ Pháp đánh Nam Bộ — nên D sai)."
+    },
+    {
+      "id": 7,
+      "question": "Để mở đầu cho cuộc chiến tranh xâm lược Việt Nam lần thứ hai, Pháp đã tấn công",
+      "options": [
+        "Trụ sở Ủy ban hành chính Nam Bộ.",
+        "Cơ quan Trung ương cục miền Nam.",
+        "Căn cứ Củ Chi và địa đạo Vịnh Mốc.",
+        "Cửa biển Thuận An và kinh đô Huế."
+      ],
+      "answer": 0,
+      "explanation": "Đêm 22 rạng sáng 23/9/1945, được quân Anh giúp sức, thực dân Pháp đánh úp trụ sở Ủy ban hành chính Nam Bộ và cơ quan tự vệ Sài Gòn, mở đầu xâm lược Việt Nam lần thứ hai."
+    },
+    {
+      "id": 8,
+      "question": "Một trong những nội dung của đường lối kháng chiến chống Pháp (1945 – 1954) là",
+      "options": [
+        "Đoàn kết kháng chiến.",
+        "Vườn không nhà trống.",
+        "Toàn dân kháng chiến.",
+        "Đánh nhanh thắng nhanh."
+      ],
+      "answer": 2,
+      "explanation": "Đường lối kháng chiến chống Pháp: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế."
+    },
+    {
+      "id": 9,
+      "question": "Đâu là một trong những thắng lợi mà nhân dân Việt Nam đã giành được trong cuộc kháng chiến chống Pháp (1945 – 1954)?",
+      "options": [
+        "Chiến thắng An Lão.",
+        "Chiến thắng Việt Bắc.",
+        "Chiến thắng Cửa Việt.",
+        "Chiến thắng Vạn Tường."
+      ],
+      "answer": 1,
+      "explanation": "Việt Bắc thu – đông 1947 thuộc kháng chiến chống Pháp. An Lão (1964), Vạn Tường (1965), Cửa Việt (1973) đều thuộc kháng chiến chống Mỹ."
+    },
+    {
+      "id": 10,
+      "question": "Hoàn cảnh ra đời của kế hoạch quân sự Na-va (1953) là",
+      "options": [
+        "Việt Nam đang gặp nhiều khó khăn.",
+        "Cuộc chiến tranh Triều Tiên bùng nổ.",
+        "Quân Pháp thiệt hại hết sức nặng nề.",
+        "Mỹ ép Pháp kết thúc nhanh chiến tranh."
+      ],
+      "answer": 2,
+      "explanation": "Sau 8 năm xâm lược, quân Pháp thiệt hại hết sức nặng nề, lún sâu vào thế bị động nên tháng 5/1953, dựa vào viện trợ Mỹ, Pháp đề ra kế hoạch Na-va hòng xoay chuyển cục diện."
+    },
+    {
+      "id": 11,
+      "question": "Sau Đại hội đại biểu lần thứ II (2/1951), Đảng Cộng sản Đông Dương có tên gọi là",
+      "options": [
+        "Đảng Lao động Việt Nam.",
+        "Việt Nam Quốc dân đảng.",
+        "An Nam Cộng sản đảng.",
+        "Đông Dương Cộng sản đảng."
+      ],
+      "answer": 0,
+      "explanation": "Tháng 2/1951, Đại hội đại biểu lần thứ II quyết định đưa Đảng ra hoạt động công khai ở Việt Nam với tên gọi mới là Đảng Lao động Việt Nam."
+    },
+    {
+      "id": 12,
+      "question": "Chiến dịch tấn công tập đoàn cứ điểm Điện Biên Phủ diễn ra trong bao nhiêu đợt?",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "5."
+      ],
+      "answer": 1,
+      "explanation": "Chiến dịch Điện Biên Phủ (13/3 – 7/5/1954) diễn ra trong 3 đợt: Đợt 1 (13–17/3), Đợt 2 (30/3–26/4), Đợt 3 (1–7/5/1954)."
+    },
+    {
+      "id": 13,
+      "question": "Một trong những nguyên nhân chủ quan dẫn đến thắng lợi của cuộc kháng chiến chống Pháp (1945 – 1954) là",
+      "options": [
+        "Sự lãnh đạo đúng đắn của Đảng.",
+        "Viện trợ to lớn của Trung Quốc.",
+        "Ba nước Đông Dương đoàn kết.",
+        "Phong trào phản đối chiến tranh."
+      ],
+      "answer": 0,
+      "explanation": "Sự lãnh đạo đúng đắn của Đảng là nguyên nhân chủ quan quyết định nhất. Ba đáp án còn lại là nguyên nhân khách quan (quốc tế)."
+    },
+    {
+      "id": 14,
+      "question": "Trong khoảng thời gian từ đầu tháng 9/1945 đến cuối tháng 12/1946, nước Việt Nam Dân chủ Cộng hòa gặp trở ngại nào sau đây?",
+      "options": [
+        "Chỉ có một số nước Đồng minh công khai ủng hộ Việt Nam độc lập.",
+        "Mỹ viện trợ cho Pháp trong cuộc chiến tranh xâm lược Đông Dương.",
+        "Việt Nam nằm trong khu vực ảnh hưởng của các nước phương Tây.",
+        "Mỹ biến Việt Nam thành tâm điểm của cục diện hai cực, hai phe."
+      ],
+      "answer": 2,
+      "explanation": "Theo quyết định Hội nghị I-an-ta (2/1945), Đông Nam Á (trong đó có Việt Nam) vẫn thuộc phạm vi ảnh hưởng truyền thống của các nước phương Tây, tạo điều kiện cho Pháp quay lại xâm lược."
+    },
+    {
+      "id": 15,
+      "question": "Thắng lợi nào của quân và dân Việt Nam đã đánh bại chiến thuật “đánh nhanh thắng nhanh” của Pháp, buộc chúng phải chuyển sang đánh lâu dài?",
+      "options": [
+        "Tầm Vu (1948).",
+        "Biên Giới (1950).",
+        "Việt Bắc (1947).",
+        "Hòa Bình (1951)."
+      ],
+      "answer": 2,
+      "explanation": "Chiến thắng Việt Bắc thu – đông 1947 đập tan chiến lược “đánh nhanh thắng nhanh” của thực dân Pháp, buộc chúng phải chuyển sang đánh lâu dài với ta."
+    },
+    {
+      "id": 16,
+      "question": "Quân dân Việt Nam đã giành quyền chủ động trên chiến trường chính Bắc Bộ sau thắng lợi của chiến dịch nào sau đây?",
+      "options": [
+        "Tầm Vu (1948).",
+        "Biên Giới (1950).",
+        "Việt Bắc (1947).",
+        "Hòa Bình (1951)."
+      ],
+      "answer": 1,
+      "explanation": "Chiến dịch Biên Giới thu – đông 1950 giúp khai thông biên giới Việt – Trung và đưa quân dân ta giành quyền chủ động trên chiến trường chính Bắc Bộ."
+    },
+    {
+      "id": 17,
+      "question": "Pháp đề ra kế hoạch Na-va (1953) với mục đích chính là",
+      "options": [
+        "Kết thúc chiến tranh trong danh dự.",
+        "Đưa được tù binh Pháp trở về nước.",
+        "Tiêu diệt hoàn toàn bộ đội Việt Nam.",
+        "Thành lập Liên bang Đông Dương."
+      ],
+      "answer": 0,
+      "explanation": "Pháp đặt mục tiêu trong vòng 18 tháng giành thắng lợi quân sự quyết định để “kết thúc chiến tranh trong danh dự”."
+    },
+    {
+      "id": 18,
+      "question": "Một trong những mục đích của Pháp khi đưa quân tấn công lên Việt Bắc (1947) là",
+      "options": [
+        "Kết thúc chiến tranh trong danh dự.",
+        "Đưa được tù binh Pháp trở về nước.",
+        "Tiêu diệt cơ quan đầu não kháng chiến.",
+        "Thành lập Liên bang Đông Dương."
+      ],
+      "answer": 2,
+      "explanation": "Pháp mở cuộc hành quân lên Việt Bắc nhằm tiêu diệt cơ quan đầu não kháng chiến, bộ đội chủ lực ta và khóa chặt biên giới Việt – Trung."
+    },
+    {
+      "id": 19,
+      "question": "Một trong những điểm mới trong Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2/1951) là",
+      "options": [
+        "Đã nghe và thông qua Báo cáo chính trị.",
+        "Xác định nhiệm vụ cách mạng từng miền.",
+        "Đã đưa Đảng ra hoạt động công khai.",
+        "Tổng kết kinh nghiệm đấu tranh của Đảng."
+      ],
+      "answer": 2,
+      "explanation": "Sau thời gian rút vào hoạt động bí mật (từ 11/1945), điểm mới nổi bật tại Đại hội II (1951) là đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam. (Phương án B là của Đại hội III năm 1960)."
+    },
+    {
+      "id": 20,
+      "question": "Từ 1954 đến 1956, miền Bắc thực hiện cải cách ruộng đất với mục tiêu nào sau đây?",
+      "options": [
+        "Người cày có ruộng.",
+        "Đánh đuổi đế quốc.",
+        "Công bằng và dân chủ.",
+        "Thống nhất đất nước."
+      ],
+      "answer": 0,
+      "explanation": "Cải cách ruộng đất (1954–1956) nhằm xóa bỏ chế độ chiếm hữu ruộng đất phong kiến, thực hiện triệt để khẩu hiệu “người cày có ruộng”."
+    },
+    {
+      "id": 21,
+      "question": "Trong giai đoạn từ 1954 đến 1959, mục tiêu đấu tranh chủ yếu của nhân dân miền Nam là",
+      "options": [
+        "Đòi Mỹ – Diệm thi hành Hiệp định Giơ-ne-vơ.",
+        "Xây dựng và phát triển các lực lượng vũ trang.",
+        "Chuẩn bị tổ chức các cuộc phản công quân sự.",
+        "Xây dựng các căn cứ địa ở nông thôn, rừng núi."
+      ],
+      "answer": 0,
+      "explanation": "Từ 1954 đến 1959, nhân dân miền Nam đấu tranh chính trị hòa bình, đòi Mỹ – Diệm thi hành Hiệp định Giơ-ne-vơ, hiệp thương tổng tuyển cử thống nhất đất nước."
+    },
+    {
+      "id": 22,
+      "question": "Nghị quyết 15 của Đảng Lao động Việt Nam (1959) đã quyết định",
+      "options": [
+        "Tiến hành chiến tranh du kích, xây dựng các căn cứ địa.",
+        "Phát lệnh tổng khởi nghĩa tiến công trên toàn miền Nam.",
+        "Để nhân dân miền Nam sử dụng bạo lực khởi nghĩa.",
+        "Phái lực lượng ra miền Bắc chở vũ khí vào Nam đánh Mỹ."
+      ],
+      "answer": 2,
+      "explanation": "Nghị quyết 15 (1/1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng đánh đổ chính quyền Mỹ – Diệm, kết hợp đấu tranh chính trị và vũ trang."
+    },
+    {
+      "id": 23,
+      "question": "Nghị quyết 15 của Đảng Lao động Việt Nam (1959) ra đời trong hoàn cảnh",
+      "options": [
+        "Liên Xô, Trung Quốc ủng hộ mạnh mẽ.",
+        "Thời cơ để tiến công cách mạng đã đến.",
+        "Lực lượng vũ trang ba thứ quân phát triển.",
+        "Cách mạng miền Nam bị tổn thất nặng nề."
+      ],
+      "answer": 3,
+      "explanation": "Chính sách “tố cộng, diệt cộng” và Luật 10/59 của chính quyền Mỹ – Diệm gây tổn thất nặng nề cho cách mạng miền Nam, đòi hỏi phải chuyển hướng đấu tranh."
+    },
+    {
+      "id": 24,
+      "question": "Nội dung nào sau đây không phải là ý nghĩa của phong trào “Đồng khởi” (1959 – 1960) ở miền Nam Việt Nam?",
+      "highlightNeg": "không phải",
+      "options": [
+        "Lung lay tận gốc chính quyền Ngô Đình Diệm.",
+        "Đánh bại “chiến tranh cục bộ” của đế quốc Mỹ.",
+        "Bước phát triển mới của cách mạng miền Nam.",
+        "Cách mạng miền Nam chuyển sang thế phản công."
+      ],
+      "answer": 1,
+      "explanation": "Phong trào “Đồng khởi” góp phần đánh bại chiến lược “Chiến tranh đơn phương” (1954–1960), KHÔNG phải “Chiến tranh cục bộ” (1965–1968)."
+    },
+    {
+      "id": 25,
+      "question": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc có vai trò",
+      "options": [
+        "Quyết định nhất đối với sự phát triển của cách mạng cả nước.",
+        "Quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+        "Quyết định thành công của cách mạng xã hội chủ nghĩa trên cả nước.",
+        "Quyết định với sự nghiệp giải phóng miền Nam, thống nhất đất nước."
+      ],
+      "answer": 0,
+      "explanation": "Đại hội III (9/1960): miền Bắc có vai trò “quyết định nhất” đối với sự phát triển của toàn bộ cách mạng cả nước; miền Nam có vai trò “quyết định trực tiếp” đối với sự nghiệp giải phóng miền Nam."
+    },
+    {
+      "id": 26,
+      "question": "Từ năm 1961 – 1965, Mỹ thực hiện chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+      "options": [
+        "Chiến tranh đặc biệt.",
+        "Chiến tranh cục bộ.",
+        "Chiến tranh đơn phương.",
+        "Việt Nam hóa chiến tranh."
+      ],
+      "answer": 0,
+      "explanation": "Trình tự: Đơn phương (1954–1960) → Đặc biệt (1961–1965) → Cục bộ (1965–1968) → Việt Nam hóa (1969–1973)."
+    },
+    {
+      "id": 27,
+      "question": "Âm mưu cơ bản của Mỹ trong chiến lược “Chiến tranh đặc biệt” là",
+      "options": [
+        "Dùng người Việt đánh người Việt.",
+        "Dùng chiến tranh nuôi chiến tranh.",
+        "Giành lại quyền chủ động đã bị mất.",
+        "Ngăn chặn sự chi viện của miền Bắc."
+      ],
+      "answer": 0,
+      "explanation": "Mỹ dùng quân đội Sài Gòn dưới sự chỉ huy của cố vấn Mỹ, dựa vào vũ khí trang bị Mỹ để thực hiện âm mưu “dùng người Việt đánh người Việt”."
+    },
+    {
+      "id": 28,
+      "question": "Về quân sự, nhân dân miền Nam Việt Nam giành thắng lợi nào sau đây trong cuộc chiến đấu chống chiến lược “Chiến tranh đặc biệt” (1961 – 1965) của Mỹ?",
+      "options": [
+        "Ký Hiệp định Paris.",
+        "Ký Hiệp định Giơ-ne-vơ.",
+        "Ký Tạm ước Việt – Pháp.",
+        "Chiến thắng Ấp Bắc."
+      ],
+      "answer": 3,
+      "explanation": "Chiến thắng Ấp Bắc (2/1/1963) là thắng lợi quân sự tiêu biểu mở đầu trong cuộc chiến đấu chống “Chiến tranh đặc biệt”."
+    },
+    {
+      "id": 29,
+      "question": "Một trong những thắng lợi của quân dân miền Nam trong cuộc chiến đấu chống chiến lược “Chiến tranh cục bộ” của Mỹ (1965 – 1968) là",
+      "options": [
+        "Đồng Xoài.",
+        "Vạn Tường.",
+        "Trung Lào.",
+        "Bình Giã."
+      ],
+      "answer": 1,
+      "explanation": "Vạn Tường (8/1965) mở đầu thắng lợi chống “Chiến tranh cục bộ”. Đồng Xoài, Bình Giã thuộc giai đoạn chống “Chiến tranh đặc biệt”; Trung Lào thuộc chống Pháp."
+    },
+    {
+      "id": 30,
+      "question": "Chiến thuật nào sau đây được Mỹ sử dụng trong chiến lược “Chiến tranh cục bộ” ở miền Nam Việt Nam (1965 – 1968)?",
+      "options": [
+        "Tìm diệt và bình định.",
+        "Đánh chắc tiến chắc.",
+        "Chiến tranh tổng lực.",
+        "Bình định lấn chiếm."
+      ],
+      "answer": 0,
+      "explanation": "Trong chiến lược “Chiến tranh cục bộ”, Mỹ triển khai chiến lược hai gọng kìm “tìm diệt” và “bình định”."
+    },
+    {
+      "id": 31,
+      "question": "Thắng lợi nào của quân dân miền Nam đã đánh bại chiến thuật “trực thăng vận, thiết xa vận” của Mỹ và tay sai?",
+      "options": [
+        "Bình Giã.",
+        "Đông Khê.",
+        "Cao Bằng.",
+        "Phước Long."
+      ],
+      "answer": 0,
+      "explanation": "Chiến thắng Bình Giã (cuối 1964 – đầu 1965) làm phá sản về cơ bản chiến lược “Chiến tranh đặc biệt”, đánh bại các chiến thuật “trực thăng vận, thiết xa vận”."
+    },
+    {
+      "id": 32,
+      "question": "Trong cuộc chiến đấu chống chiến lược “Chiến tranh cục bộ” (1965 – 1968), quân dân miền Nam Việt Nam đã",
+      "options": [
+        "Làm phá sản hoàn toàn kế hoạch Đơ Lát đơ Tát-xi-nhi của thực dân Pháp.",
+        "Làm lung lay tận gốc chính quyền Ngô Đình Diệm.",
+        "Đánh thắng chiến thuật “tìm diệt” của đế quốc Mỹ và quân đội Sài Gòn.",
+        "Đập tan kế hoạch đánh nhanh thắng nhanh của Pháp."
+      ],
+      "answer": 2,
+      "explanation": "Quân dân miền Nam đánh bại hai cuộc phản công chiến lược mùa khô 1965–1966 và 1966–1967, đánh thắng chiến thuật “tìm diệt” của Mỹ và quân đội Sài Gòn."
+    },
+    {
+      "id": 33,
+      "question": "Sau thất bại trong cuộc Tiến công chiến lược năm 1972 của quân dân miền Nam, Mỹ phải “Mỹ hóa trở lại” chiến tranh có nghĩa là",
+      "options": [
+        "Chống phá kế hoạch lập Liên bang Đông Dương.",
+        "Đã thể hiện quyết tâm đánh bại quân giải phóng.",
+        "Sẽ sử dụng quân đội Sài Gòn như lực lượng chính.",
+        "Thừa nhận sự thất bại của Việt Nam hóa chiến tranh."
+      ],
+      "answer": 3,
+      "explanation": "“Việt Nam hóa chiến tranh” chủ trương rút quân Mỹ, để quân đội Sài Gòn tự gánh vác. Việc Mỹ phải ồ ạt huy động lại không quân và hải quân tham chiến chứng tỏ chiến lược này đã thất bại."
+    },
+    {
+      "id": 34,
+      "question": "Thắng lợi nào của quân và dân Việt Nam đã buộc Mỹ phải đến đàm phán tại Hội nghị Paris?",
+      "options": [
+        "Mậu Thân.",
+        "Vạn Tường.",
+        "Núi Thành.",
+        "Phước Long."
+      ],
+      "answer": 0,
+      "explanation": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ chấp nhận đàm phán tại Paris."
+    },
+    {
+      "id": 35,
+      "question": "Trong giai đoạn 1969 – 1973, Mỹ có hành động nào sau đây ở Việt Nam?",
+      "options": [
+        "Vận động các nước Đông Âu tham chiến.",
+        "Lôi kéo tất cả các nước châu Phi tham chiến.",
+        "Lôi kéo tất cả các nước châu Á tham chiến.",
+        "Rút dần lực lượng quân Mỹ khỏi miền Nam."
+      ],
+      "answer": 3,
+      "explanation": "Trong chiến lược “Việt Nam hóa chiến tranh” (1969–1973), Mỹ rút dần quân viễn chinh Mỹ và quân đồng minh khỏi miền Nam Việt Nam."
+    },
+    {
+      "id": 36,
+      "question": "Một trong những điểm tương đồng của chiến thắng Điện Biên Phủ (1954) và “Điện Biên Phủ trên không” (1972) về tác động đến mặt trận ngoại giao là",
+      "options": [
+        "Buộc kẻ thù phải thừa nhận xâm lược và rút quân.",
+        "Góp phần quyết định thắng lợi trên bàn đàm phán.",
+        "Giành ưu thế ngoại giao cho phe xã hội chủ nghĩa.",
+        "Buộc Mỹ rút hết quân xâm lược và tay sai về nước."
+      ],
+      "answer": 1,
+      "explanation": "Điện Biên Phủ (1954) quyết định thắng lợi tại Hội nghị Giơ-ne-vơ; “Điện Biên Phủ trên không” (12/1972) buộc Mỹ phải ký Hiệp định Paris (1/1973)."
+    },
+    {
+      "id": 37,
+      "question": "Nội dung nào sau đây là điểm khác nhau giữa chiến lược “Chiến tranh cục bộ” (1965 – 1968) với chiến lược “Chiến tranh đặc biệt” (1961 – 1965) của Mỹ ở miền Nam Việt Nam?",
+      "options": [
+        "Có sự thay đổi về vai trò của lực lượng tham chiến trên chiến trường.",
+        "Thực hiện âm mưu chiến lược của Mỹ trong chiến tranh xâm lược Việt Nam.",
+        "Mỹ tiến hành những hoạt động chống phá cách mạng miền Bắc Việt Nam.",
+        "Được triển khai khi quân đội Mỹ đã giành được thế chủ động trên chiến trường."
+      ],
+      "answer": 0,
+      "explanation": "Ở “Chiến tranh đặc biệt”, quân đội Sài Gòn là lực lượng chính; sang “Chiến tranh cục bộ”, quân viễn chinh Mỹ trực tiếp tham chiến và giữ vai trò chủ yếu trên chiến trường."
+    },
+    {
+      "id": 38,
+      "question": "Một trong những điểm tương đồng về mục đích của Mỹ khi tiến hành hai cuộc chiến tranh phá hoại miền Bắc từ 1965 – 1968 và 1972 là",
+      "options": [
+        "Buộc quân dân Việt Nam đầu hàng không điều kiện.",
+        "Khống chế, hủy diệt đường Hồ Chí Minh trên biển.",
+        "Phá hoại tiềm lực kinh tế, quốc phòng của miền Bắc.",
+        "Buộc Việt Nam ký hiệp định theo hướng có lợi cho Mỹ."
+      ],
+      "answer": 2,
+      "explanation": "Cả hai cuộc chiến tranh phá hoại miền Bắc đều nhằm phá hoại tiềm lực kinh tế, quốc phòng, ngăn chặn chi viện cho miền Nam và làm lung lay ý chí kháng chiến. (D chỉ rõ rệt ở lần thứ 2 năm 1972)."
+    },
+    {
+      "id": 39,
+      "question": "Một trong những điểm giống nhau của chiến dịch Điện Biên Phủ (1954) và chiến dịch Hồ Chí Minh (1975) là",
+      "options": [
+        "Huy động tối đa lực lượng.",
+        "Phương châm chiến dịch.",
+        "Phương thức để chiến đấu.",
+        "Sự phối hợp của không quân."
+      ],
+      "answer": 0,
+      "explanation": "Cả hai đều là trận quyết chiến chiến lược cuối cùng, huy động tối đa lực lượng và sức mạnh cả nước. (Phương châm, phương thức khác nhau; năm 1954 chưa có không quân ta tham chiến)."
+    },
+    {
+      "id": 40,
+      "question": "Dựa vào bảng thông tin, hãy nối cột A với cột B để thấy được những thắng lợi đã góp phần đánh bại các chiến lược chiến tranh mà Mỹ đã áp dụng ở miền Nam.",
+      "table": {
+        "title": "Bảng nối cột: Chiến lược chiến tranh và thắng lợi tiêu biểu",
+        "unit": "",
+        "headers": [
+          "Cột A (Chiến lược chiến tranh)",
+          "Cột B (Thắng lợi tiêu biểu)"
+        ],
+        "rows": [
+          [
+            "1. Chiến tranh đơn phương",
+            "A. Bình Giã"
+          ],
+          [
+            "2. Chiến tranh đặc biệt",
+            "B. Đồng Khởi"
+          ],
+          [
+            "3. Chiến tranh cục bộ",
+            "C. Tiến công chiến lược 1972"
+          ],
+          [
+            "4. Việt Nam hóa chiến tranh",
+            "D. Mậu Thân"
+          ]
+        ]
+      },
+      "options": [
+        "1B, 2A, 3D, 4C.",
+        "1B, 2D, 3A, 4C.",
+        "1B, 2C, 3D, 4A.",
+        "1B, 2C, 3D, 4B."
+      ],
+      "answer": 0,
+      "explanation": "1. Đơn phương → B. Đồng Khởi (1959–1960); 2. Đặc biệt → A. Bình Giã (1964–1965); 3. Cục bộ → D. Mậu Thân (1968); 4. Việt Nam hóa → C. Tiến công chiến lược 1972."
+    }
+  ],
+  "tf": [
+    {
+      "id": 1,
+      "source": "SGK – KNTT Lịch sử 12, tr. 38",
+      "passage": "“Trên thế giới, hệ thống xã hội chủ nghĩa đang hình thành. Phong trào giải phóng dân tộc dâng cao ở các nước thuộc địa và phụ thuộc. Phong trào đấu tranh vì hòa bình, dân chủ phát triển ở các nước tư bản. Sự hình thành Trật tự thế giới hai cực I-an-ta và tình trạng Chiến tranh lạnh cũng tác động to lớn đến tình hình Việt Nam.\n\nỞ Việt Nam, nhân dân đã giành quyền làm chủ, bước đầu được hưởng những quyền lợi do chế độ mới mang lại nên đồng lòng ủng hộ cách mạng. Tuy nhiên, cách mạng Việt Nam cũng đứng trước những thử thách to lớn như: Quân đội các nước đế quốc dưới danh nghĩa Đồng minh kéo vào Việt Nam, các thế lực phản động trong nước ra sức chống phá cách mạng, trên đất nước vẫn còn khoảng sáu vạn quân Nhật chờ giải giáp...”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Tư liệu trên đề cập đến thuận lợi và khó khăn của cách mạng Việt Nam sau năm 1945.",
+          "answer": true,
+          "explanation": "Đoạn 1 và đầu đoạn 2 nêu thuận lợi quốc tế và trong nước; phần sau nêu các thử thách to lớn."
+        },
+        {
+          "key": "b",
+          "text": "Sau năm 1945, Việt Nam ở vào tình thế khó khăn, nguy hiểm, “ngàn cân treo sợi tóc”.",
+          "answer": true,
+          "explanation": "Trước giặc ngoại xâm, nội phản cùng khó khăn chồng chất, nền độc lập non trẻ rơi vào tình thế “ngàn cân treo sợi tóc”."
+        },
+        {
+          "key": "c",
+          "text": "Thuận lợi lớn nhất của Việt Nam sau năm 1945 là sự ủng hộ, giúp đỡ của quân Đồng minh.",
+          "answer": false,
+          "explanation": "Quân Đồng minh kéo vào thực chất chống phá cách mạng; thuận lợi cơ bản nhất là nhân dân giành quyền làm chủ, đồng lòng ủng hộ cách mạng."
+        },
+        {
+          "key": "d",
+          "text": "Sau Cách mạng tháng Tám, hệ thống xã hội chủ nghĩa đã ủng hộ, công nhận Việt Nam.",
+          "answer": false,
+          "explanation": "Sau CMT8 năm 1945 hệ thống XHCN mới đang hình thành; phải đến tháng 1/1950 Trung Quốc, Liên Xô và các nước XHCN mới chính thức công nhận Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "source": "SGK – KNTT Lịch sử 12, tr. 39",
+      "passage": "“Sau khi thực dân Pháp và Chính phủ Trung Hoa Dân quốc ký Hiệp ước Hoa – Pháp (28-2-1946), Chủ tịch Hồ Chí Minh thay mặt Chính phủ Việt Nam Dân chủ Cộng hòa ký với Pháp Hiệp định Sơ bộ (6-3-1946). Mặc dù Chính phủ Việt Nam luôn tỏ rõ thiện chí hòa bình, nhưng thực dân Pháp luôn tìm cách phá hoại những điều đã ký kết, đẩy mạnh xâm lược cả nước ta. Trước tình hình đó, ngày 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến.”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Tư liệu trên nói về sách lược ngoại giao của Việt Nam Dân chủ Cộng hòa sau năm 1945.",
+          "answer": true,
+          "explanation": "Phản ánh trực tiếp chủ trương ký Hiệp định Sơ bộ 6/3/1946 và nỗ lực hòa hoãn ngoại giao trước 19/12/1946."
+        },
+        {
+          "key": "b",
+          "text": "Hiệp định Sơ bộ tạo ra một khoảng thời gian hòa bình để Việt Nam chuẩn bị lực lượng.",
+          "answer": true,
+          "explanation": "Giúp đẩy nhanh 20 vạn quân Trung Hoa Dân quốc về nước, tranh thủ thời gian củng cố chính quyền và chuẩn bị kháng chiến lâu dài."
+        },
+        {
+          "key": "c",
+          "text": "Do Pháp không có thiện chí hòa bình, Việt Nam đã xé bỏ Hiệp định và gây chiến tranh.",
+          "answer": false,
+          "explanation": "Thực dân Pháp mới là bên phá hoại Hiệp định và đẩy mạnh xâm lược; Việt Nam giữ thiện chí hòa bình và chỉ cầm súng tự vệ."
+        },
+        {
+          "key": "d",
+          "text": "Hiệp định Sơ bộ đã góp phần phân hóa kẻ thù, tạo ra điều kiện để toàn quốc kháng chiến.",
+          "answer": true,
+          "explanation": "Loại bớt quân Trung Hoa Dân quốc giúp tránh cùng lúc đối đầu nhiều kẻ thù, tạo điều kiện chuẩn bị toàn quốc kháng chiến."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "source": "SGK – CTST Lịch sử 12, tr. 41",
+      "passage": "“Tháng 02/1951, tại chiến khu Việt Bắc, Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương đã họp và quyết định đưa Đảng ra hoạt động công khai với tên mới là Đảng Lao động Việt Nam. Đại hội đánh dấu bước phát triển mới trong quá trình trưởng thành và lãnh đạo cách mạng của Đảng, là “Đại hội kháng chiến thắng lợi”. Sau đó, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành Mặt trận Liên Việt (3/1951) nhằm củng cố sức mạnh đoàn kết thống nhất toàn dân tộc; đồng thời, Liên minh nhân dân Việt – Miên – Lào được thành lập (11/3/1951) nhằm tăng cường khối đoàn kết ba nước Đông Dương chống kẻ thù chung.”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Tại Đại hội lần thứ hai, Đảng Cộng sản Đông Dương trở thành đảng cầm quyền.",
+          "answer": false,
+          "explanation": "Đảng trở thành đảng cầm quyền từ sau Cách mạng tháng Tám năm 1945; Đại hội II (1951) đưa Đảng ra hoạt động công khai."
+        },
+        {
+          "key": "b",
+          "text": "Sau Đại hội, Đảng Cộng sản Đông Dương đổi tên là Đảng Lao động Việt Nam.",
+          "answer": true,
+          "explanation": "Khớp trực tiếp tư liệu: ở Việt Nam Đảng hoạt động công khai với tên mới là Đảng Lao động Việt Nam."
+        },
+        {
+          "key": "c",
+          "text": "Mặt trận Liên Việt ra đời nhằm đoàn kết ba dân tộc Đông Dương để chống Pháp.",
+          "answer": false,
+          "explanation": "Mặt trận Liên Việt nhằm đoàn kết toàn dân tộc Việt Nam; đoàn kết ba nước Đông Dương là Liên minh nhân dân Việt – Miên – Lào."
+        },
+        {
+          "key": "d",
+          "text": "Liên minh Việt – Miên – Lào là tổ chức chính trị của Đảng Lao động Việt Nam.",
+          "answer": false,
+          "explanation": "Đây là khối liên minh đoàn kết chiến đấu của nhân dân ba nước Đông Dương chống kẻ thù chung, không phải tổ chức riêng của Đảng Lao động Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "source": "SGK – CTST Lịch sử 12, tr. 45",
+      "passage": "Tư liệu 1: “Lần đầu tiên trong lịch sử, một nước thuộc địa nhỏ yếu đã đánh thắng một nước thực dân hùng mạnh. Đó là một thắng lợi vẻ vang của nhân dân Việt Nam, thắng lợi của các lực lượng hòa bình, dân chủ và xã hội chủ nghĩa trên thế giới.”\n\nTư liệu 2: “Thắng lợi của Việt Nam trong cuộc kháng chiến chống Pháp đã giáng đòn nặng nề vào tham vọng xâm lược, âm mưu nô dịch của chủ nghĩa đế quốc từ sau Chiến tranh thế giới thứ hai, góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân cũ. Thắng lợi của nhân dân Việt Nam trong kháng chiến chống xâm lược đã cổ vũ phong trào giải phóng dân tộc ở châu Á, châu Phi và khu vực Mỹ La-tinh.”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Tư liệu 1 nói về ý nghĩa cuộc kháng chiến chống Pháp của nhân dân Việt Nam.",
+          "answer": true,
+          "explanation": "Đúng với ý nghĩa lịch sử của thắng lợi kháng chiến chống thực dân Pháp (1945–1954)."
+        },
+        {
+          "key": "b",
+          "text": "Tư liệu 2 nói về ý nghĩa cuộc kháng chiến chống Mỹ của nhân dân Việt Nam.",
+          "answer": false,
+          "explanation": "Tư liệu 2 ghi rõ “Thắng lợi của Việt Nam trong cuộc kháng chiến chống Pháp…”, không phải chống Mỹ."
+        },
+        {
+          "key": "c",
+          "text": "Thắng lợi của nhân dân Việt Nam làm sụp đổ hoàn toàn chủ nghĩa thực dân cũ.",
+          "answer": false,
+          "explanation": "Tư liệu khẳng định “góp phần làm tan rã” hệ thống thuộc địa của chủ nghĩa thực dân cũ, chưa sụp đổ hoàn toàn ngay lúc đó."
+        },
+        {
+          "key": "d",
+          "text": "Với thắng lợi của kháng chiến chống Pháp, Việt Nam hoàn toàn độc lập, tự do.",
+          "answer": false,
+          "explanation": "Sau năm 1954, mới chỉ miền Bắc được hoàn toàn giải phóng; đất nước tạm bị chia cắt hai miền."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "source": "SGK – KNTT Lịch sử 12, tr. 52",
+      "passage": "“Năm tháng sẽ trôi qua nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỷ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc.”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Tư liệu trên nói về ý nghĩa cuộc kháng chiến chống Mỹ của nhân dân Việt Nam.",
+          "answer": true,
+          "explanation": "Khớp trực tiếp với đoạn trích nói về tầm vóc của cuộc kháng chiến chống Mỹ, cứu nước."
+        },
+        {
+          "key": "b",
+          "text": "Cuộc kháng chiến này đã chấm dứt hoàn toàn chủ nghĩa thực dân cũ trên thế giới.",
+          "answer": false,
+          "explanation": "Chống Pháp mới gắn với làm tan rã chủ nghĩa thực dân cũ; chống Mỹ giáng đòn nặng vào chủ nghĩa thực dân mới của đế quốc Mỹ."
+        },
+        {
+          "key": "c",
+          "text": "Đó là một chiến công vĩ đại, có tầm quan trọng quốc tế to lớn và tính thời đại sâu sắc.",
+          "answer": true,
+          "explanation": "Khớp nguyên văn nội dung trong đoạn tư liệu trích từ SGK."
+        },
+        {
+          "key": "d",
+          "text": "Cuộc kháng chiến chống Mỹ thắng lợi đã chấm dứt mọi cuộc chiến tranh ở Việt Nam.",
+          "answer": false,
+          "explanation": "Sau năm 1975, Việt Nam vẫn phải tiến hành các cuộc chiến tranh bảo vệ biên giới Tây Nam và biên giới phía Bắc."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "source": "SGK – KNTT Lịch sử 12, tr. 45",
+      "passage": "“Ngay sau Hiệp định Giơ-ne-vơ, Mỹ thay chân Pháp, dựng lên chính quyền tay sai đứng đầu là Ngô Đình Diệm (chính quyền Sài Gòn) ở miền Nam Việt Nam. Âm mưu của Mỹ là chia cắt Việt Nam, biến miền Nam Việt Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ ở Đông Nam Á, ngăn chặn chủ nghĩa cộng sản và phong trào giải phóng đang dâng cao ở khu vực này. Dân tộc Việt Nam tạm thời bị chia cắt làm hai miền: miền Bắc được hoàn toàn giải phóng tiến lên xây dựng chủ nghĩa xã hội, miền Nam phải tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân, thực hiện hòa bình, thống nhất nước nhà.”",
+      "items": [
+        {
+          "key": "a",
+          "text": "Với quyết định của Hiệp định Giơ-ne-vơ, Việt Nam bị chia cắt làm hai quốc gia.",
+          "answer": false,
+          "explanation": "Vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời chờ tổng tuyển cử, không phải biên giới chia cắt Việt Nam thành hai quốc gia."
+        },
+        {
+          "key": "b",
+          "text": "Miền Nam đã trở thành quốc gia độc lập tự chủ và là thuộc địa kiểu mới của Mỹ.",
+          "answer": false,
+          "explanation": "Miền Nam bị biến thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ, không phải quốc gia độc lập tự chủ."
+        },
+        {
+          "key": "c",
+          "text": "Miền Bắc có hòa bình và tiến lên xây dựng chủ nghĩa xã hội, làm hậu phương lớn.",
+          "answer": true,
+          "explanation": "Miền Bắc hoàn toàn giải phóng, tiến lên xây dựng CNXH và trở thành hậu phương lớn cho cách mạng miền Nam."
+        },
+        {
+          "key": "d",
+          "text": "Cách mạng Việt Nam sau năm 1954 nhiệm vụ chung cả 2 miền là chống Mỹ cứu nước.",
+          "answer": true,
+          "explanation": "Tuy hai miền có hai nhiệm vụ chiến lược riêng nhưng cùng hướng đến nhiệm vụ chung là chống Mỹ, cứu nước, giải phóng miền Nam, thống nhất đất nước. (Lưu ý: một số đáp án nhấn mạnh cụm từ “hòa bình, thống nhất đất nước” ở giai đoạn đầu trước khi Mỹ trực tiếp đổ quân)."
+        }
+      ]
+    }
+  ]
+};
+
+    const STORAGE_KEY = 'lichsu12_ck1_2026_state_v1';
+    const THEME_KEY = 'lichsu12_ck1_2026_theme';
+    const LETTERS = ['A', 'B', 'C', 'D'];
+
+    const POINTS_P1 = 4.0;
+    const POINTS_P2 = 6.0;
+
+    let state = {
+      activeTab: 'outline',
+      outlineFilter: 'all',
+      outlineQuery: '',
+      hideOutlineAns: false,
+      tfScoring: 'graduated',
+      shuffleOpts: false,
+      optOrders: {},
+      answers: {
+        mcq: {},
+        tf: {}
+      },
+      submitted: false,
+      retryOnlyIds: null,
+      reviewFilter: 'wrong',
+      lastResult: null,
+      elapsedSeconds: 0,
+      timerTotalSeconds: 0,
+      timerRemaining: 0,
+      timerRunning: false
+    };
+
+    let timerInterval = null;
+    let pendingModalAction = null;
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    function escapeHtml(str) {
+      if (str == null) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatQuestionText(q) {
+      let txt = escapeHtml(q.question);
+      if (q.highlightNeg) {
+        const target = escapeHtml(q.highlightNeg);
+        txt = txt.replace(target, `<strong>${target}</strong>`);
+      }
+      return txt;
+    }
+
+    function fmtScore(num) {
+      return Number(num).toFixed(2).replace('.', ',');
+    }
+
+    function fmtTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+    }
+
+    function showToast(msg) {
+      const el = $('#toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function renderTable(tbl) {
+      if (!tbl) return '';
+      const head = tbl.headers.map(h => `<th>${escapeHtml(h)}</th>`).join('');
+      const rows = tbl.rows.map(r => `<tr>${r.map(c => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('');
+      return `
+        <div class="table-card">
+          <div class="table-caption">
+            <div class="table-title">${escapeHtml(tbl.title)}</div>
+            ${tbl.unit ? `<div class="table-unit">${escapeHtml(tbl.unit)}</div>` : ''}
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead><tr>${head}</tr></thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function getOptOrder(qId) {
+      if (!state.shuffleOpts) return [0, 1, 2, 3];
+      if (!state.optOrders[qId]) {
+        const arr = [0, 1, 2, 3];
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        state.optOrders[qId] = arr;
+      }
+      return state.optOrders[qId];
+    }
+
+    // Theme
+    function applyTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      $('#themeIconSun').style.display = dark ? 'block' : 'none';
+      $('#themeIconMoon').style.display = dark ? 'none' : 'block';
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          tfScoring: state.tfScoring,
+          shuffleOpts: state.shuffleOpts,
+          optOrders: state.optOrders,
+          answers: state.answers,
+          submitted: state.submitted,
+          retryOnlyIds: state.retryOnlyIds,
+          lastResult: state.lastResult,
+          elapsedSeconds: state.elapsedSeconds
+        }));
+      } catch (e) {}
+    }
+
+    function loadState() {
+      try {
+        const theme = localStorage.getItem(THEME_KEY);
+        if (theme === 'dark') applyTheme(true);
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return;
+        if (parsed.tfScoring) state.tfScoring = parsed.tfScoring;
+        if (typeof parsed.shuffleOpts === 'boolean') state.shuffleOpts = parsed.shuffleOpts;
+        if (parsed.optOrders && typeof parsed.optOrders === 'object') state.optOrders = parsed.optOrders;
+        if (parsed.answers && parsed.answers.mcq && parsed.answers.tf) state.answers = parsed.answers;
+        if (typeof parsed.submitted === 'boolean') state.submitted = parsed.submitted;
+        if (parsed.retryOnlyIds) state.retryOnlyIds = parsed.retryOnlyIds;
+        if (parsed.lastResult) state.lastResult = parsed.lastResult;
+        if (typeof parsed.elapsedSeconds === 'number') state.elapsedSeconds = parsed.elapsedSeconds;
+      } catch (e) {}
+    }
+
+    // Modal
+    function openModal(title, desc, onConfirm) {
+      $('#modalTitle').textContent = title;
+      $('#modalDesc').textContent = desc;
+      pendingModalAction = onConfirm;
+      $('#confirmModal').classList.add('open');
+    }
+
+    function closeModal() {
+      $('#confirmModal').classList.remove('open');
+      pendingModalAction = null;
+    }
+
+    // Confetti celebration
+    function fireConfetti() {
+      const canvas = $('#confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ['#9f1239', '#d97706', '#059669', '#fb7185', '#fbbf24'];
+      const parts = Array.from({ length: 90 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * canvas.height * 0.4,
+        r: 4 + Math.random() * 6,
+        d: 1 + Math.random() * 3,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        tilt: Math.random() * 10 - 5,
+        tiltAngle: 0,
+        tiltSpeed: 0.04 + Math.random() * 0.08
+      }));
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        parts.forEach(p => {
+          p.tiltAngle += p.tiltSpeed;
+          p.y += p.d + 2.2;
+          p.x += Math.sin(p.tiltAngle) * 1.4;
+          ctx.fillStyle = p.color;
+          ctx.fillRect(p.x, p.y, p.r, p.r * 0.6);
+        });
+        frames++;
+        if (frames < 130) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    // Quick key matrix
+    function renderQuickKey() {
+      const mcqBoxes = QUIZ_DATA.mcq.map(q =>
+        `<div class="mini-key"><span class="mono" style="color:var(--text-muted)">${q.id}.</span> <strong style="color:var(--primary)">${LETTERS[q.answer]}</strong></div>`
+      ).join('');
+      const tfBoxes = QUIZ_DATA.tf.map(q => {
+        const pat = q.items.map(it => `${it.key}:${it.answer ? 'Đ' : 'S'}`).join(' ');
+        return `<div class="mini-key" style="grid-column:span 2;justify-content:flex-start;gap:6px;"><span class="mono" style="color:var(--text-muted)">C${q.id}:</span> <strong style="color:var(--primary);font-size:0.78rem;">${pat}</strong></div>`;
+      }).join('');
+      $('#quickKeyBody').innerHTML = `
+        <div class="nav-group-label" style="margin-top:0;">Phần I · 40 câu nhiều phương án</div>
+        <div class="mini-key-grid">${mcqBoxes}</div>
+        <div class="nav-group-label">Phần II · 6 câu Đúng / Sai</div>
+        <div class="mini-key-grid">${tfBoxes}</div>
+      `;
+    }
+
+    // Outline View
+    function renderOutline() {
+      const wrap = $('#outlineContent');
+      wrap.classList.toggle('answers-hidden', state.hideOutlineAns);
+      const q = state.outlineQuery.trim().toLowerCase();
+      let html = '';
+
+      if (state.outlineFilter === 'all' || state.outlineFilter === 'mcq') {
+        const list = QUIZ_DATA.mcq.filter(item => {
+          if (!q) return true;
+          return (item.question + ' ' + item.options.join(' ') + ' ' + item.explanation).toLowerCase().includes(q);
+        });
+        if (list.length) {
+          html += `
+            <div class="section-block">
+              <div class="section-head">
+                <div class="section-title-group">
+                  <div class="section-num">PHẦN I</div>
+                  <div class="section-title">Câu trắc nghiệm nhiều phương án lựa chọn</div>
+                </div>
+                <div class="section-meta">${list.length}/40 câu · 0,10đ/câu</div>
+              </div>
+              <div class="q-list">
+                ${list.map(item => `
+                  <article class="q-card">
+                    <div class="q-head">
+                      <span class="q-badge">Câu ${item.id}</span>
+                      <span class="badge-status ans-reveal is-correct">Đáp án ${LETTERS[item.answer]}</span>
+                    </div>
+                    <div class="q-text">${formatQuestionText(item)}</div>
+                    ${renderTable(item.table)}
+                    <div class="options-grid">
+                      ${item.options.map((opt, idx) => `
+                        <div class="opt ${idx === item.answer ? 'correct' : ''}" style="cursor:default;">
+                          <span class="opt-letter">${LETTERS[idx]}</span>
+                          <span>${escapeHtml(opt)}</span>
+                        </div>
+                      `).join('')}
+                    </div>
+                    <div class="q-explain"><strong>Giải thích:</strong> ${escapeHtml(item.explanation)}</div>
+                  </article>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      if (state.outlineFilter === 'all' || state.outlineFilter === 'tf') {
+        const list = QUIZ_DATA.tf.filter(item => {
+          if (!q) return true;
+          const hay = item.passage + ' ' + item.source + ' ' + item.items.map(s => s.text + ' ' + s.explanation).join(' ');
+          return hay.toLowerCase().includes(q);
+        });
+        if (list.length) {
+          html += `
+            <div class="section-block">
+              <div class="section-head">
+                <div class="section-title-group">
+                  <div class="section-num">PHẦN II</div>
+                  <div class="section-title">Câu trắc nghiệm đúng sai (kèm tư liệu SGK)</div>
+                </div>
+                <div class="section-meta">${list.length}/6 câu · Tối đa 1,00đ/câu</div>
+              </div>
+              <div class="q-list">
+                ${list.map(item => `
+                  <article class="q-card">
+                    <div class="q-head">
+                      <span class="q-badge">Câu ${item.id}</span>
+                      <span class="q-source" style="margin:0;">${escapeHtml(item.source)}</span>
+                    </div>
+                    <div class="q-passage"><div class="q-passage-text">${escapeHtml(item.passage)}</div></div>
+                    <div class="tf-list">
+                      ${item.items.map(st => `
+                        <div class="tf-row-wrap">
+                          <div class="tf-row">
+                            <div class="tf-stmt"><span class="tf-label">${st.key})</span>${escapeHtml(st.text)}</div>
+                            <span class="tf-pill ans-reveal ${st.answer ? 'true' : 'false'}">${st.answer ? 'Đúng' : 'Sai'}</span>
+                          </div>
+                          <div class="tf-explain ${st.answer ? 'exp-true' : 'exp-false'}"><strong>${st.answer ? 'Đúng' : 'Sai'}:</strong> ${escapeHtml(st.explanation)}</div>
+                        </div>
+                      `).join('')}
+                    </div>
+                  </article>
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      if (!html) {
+        html = `<div class="empty-state">Không tìm thấy câu hỏi nào khớp với từ khóa “${escapeHtml(state.outlineQuery)}”.</div>`;
+      }
+      wrap.innerHTML = html;
+    }
+
+    // Active Test Question Sets
+    function getActiveSets() {
+      if (!state.retryOnlyIds) {
+        return { mcq: QUIZ_DATA.mcq, tf: QUIZ_DATA.tf };
+      }
+      return {
+        mcq: QUIZ_DATA.mcq.filter(q => state.retryOnlyIds.mcq.includes(q.id)),
+        tf: QUIZ_DATA.tf.filter(q => state.retryOnlyIds.tf.includes(q.id))
+      };
+    }
+
+    function tfScoreForCount(correctCount, mode) {
+      if (mode === 'equal') return correctCount * 0.25;
+      if (correctCount === 4) return 1.0;
+      if (correctCount === 3) return 0.5;
+      if (correctCount === 2) return 0.25;
+      if (correctCount === 1) return 0.1;
+      return 0.0;
+    }
+
+    function evaluateTest() {
+      const sets = getActiveSets();
+      const mcqUnit = POINTS_P1 / sets.mcq.length || 0;
+      const tfScale = sets.tf.length ? (POINTS_P2 / sets.tf.length) : 0;
+
+      let mcqCorrect = 0, mcqSkipped = 0;
+      const mcqDetail = {};
+      for (const q of sets.mcq) {
+        const pick = state.answers.mcq[q.id];
+        if (pick === undefined) {
+          mcqSkipped++;
+          mcqDetail[q.id] = 'skipped';
+        } else if (pick === q.answer) {
+          mcqCorrect++;
+          mcqDetail[q.id] = 'correct';
+        } else {
+          mcqDetail[q.id] = 'wrong';
+        }
+      }
+      const p1Score = sets.mcq.length ? mcqCorrect * mcqUnit : 0;
+
+      let tfFull = 0, tfPartial = 0, tfWrong = 0, tfSkipped = 0, tfItemsCorrect = 0, tfItemsTotal = sets.tf.length * 4;
+      let p2Score = 0;
+      const tfDetail = {};
+      for (const q of sets.tf) {
+        const ans = state.answers.tf[q.id] || {};
+        let answered = 0, correct = 0;
+        for (const st of q.items) {
+          if (ans[st.key] === true || ans[st.key] === false) {
+            answered++;
+            if (ans[st.key] === st.answer) {
+              correct++;
+              tfItemsCorrect++;
+            }
+          }
+        }
+        const ratio = tfScoreForCount(correct, state.tfScoring);
+        const pts = ratio * tfScale;
+        p2Score += pts;
+        let status = 'wrong';
+        if (answered === 0) { status = 'skipped'; tfSkipped++; }
+        else if (correct === 4) { status = 'correct'; tfFull++; }
+        else if (correct > 0) { status = 'partial'; tfPartial++; }
+        else { status = 'wrong'; tfWrong++; }
+        tfDetail[q.id] = { status, correct, answered, pts };
+      }
+
+      const maxTotal = (sets.mcq.length ? POINTS_P1 : 0) + (sets.tf.length ? POINTS_P2 : 0);
+      const rawTotal = p1Score + p2Score;
+      const finalScore = maxTotal > 0 ? (rawTotal / maxTotal) * 10.0 : 0;
+
+      return {
+        finalScore,
+        p1Score, p1Max: sets.mcq.length ? POINTS_P1 : 0, mcqCorrect, mcqTotal: sets.mcq.length, mcqSkipped, mcqDetail,
+        p2Score, p2Max: sets.tf.length ? POINTS_P2 : 0, tfFull, tfPartial, tfWrong, tfSkipped, tfItemsCorrect, tfItemsTotal, tfDetail
+      };
+    }
+
+    function updateProgress() {
+      const sets = getActiveSets();
+      let doneMcq = 0, doneTf = 0;
+      for (const q of sets.mcq) if (state.answers.mcq[q.id] !== undefined) doneMcq++;
+      for (const q of sets.tf) {
+        const ans = state.answers.tf[q.id] || {};
+        if (q.items.every(st => ans[st.key] === true || ans[st.key] === false)) doneTf++;
+      }
+      const total = sets.mcq.length + sets.tf.length;
+      const done = doneMcq + doneTf;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      $('#progressBarFill').style.width = `${pct}%`;
+      $('#progressCount').textContent = `Đã làm ${done}/${total} câu`;
+      $('#progressPct').textContent = `${pct}%`;
+      $('#mobileProgText').textContent = `${done}/${total} câu`;
+    }
+
+    function renderSidebar() {
+      const sets = getActiveSets();
+      const res = state.submitted ? state.lastResult : null;
+
+      $('#navGridMcq').innerHTML = sets.mcq.map(q => {
+        let cls = 'nav-dot';
+        if (res) {
+          const st = res.mcqDetail[q.id];
+          cls += st === 'correct' ? ' res-correct' : (st === 'skipped' ? ' res-skipped' : ' res-wrong');
+        } else if (state.answers.mcq[q.id] !== undefined) {
+          cls += ' done';
+        }
+        return `<button class="${cls}" type="button" data-jump="t-mcq-${q.id}">${q.id}</button>`;
+      }).join('') || '<span style="font-size:0.75rem;color:var(--text-muted);grid-column:1/-1;">Không có câu</span>';
+
+      $('#navGridTf').innerHTML = sets.tf.map(q => {
+        let cls = 'nav-dot';
+        const ans = state.answers.tf[q.id] || {};
+        const answeredCount = q.items.filter(st => ans[st.key] === true || ans[st.key] === false).length;
+        if (res) {
+          const info = res.tfDetail[q.id];
+          cls += info.status === 'correct' ? ' res-correct' : (info.status === 'partial' ? ' res-partial' : (info.status === 'skipped' ? ' res-skipped' : ' res-wrong'));
+        } else if (answeredCount === 4) {
+          cls += ' done';
+        } else if (answeredCount > 0) {
+          cls += ' partial';
+        }
+        return `<button class="${cls}" type="button" data-jump="t-tf-${q.id}">C${q.id}</button>`;
+      }).join('') || '<span style="font-size:0.75rem;color:var(--text-muted);grid-column:1/-1;">Không có câu</span>';
+
+      $$('[data-jump]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.jump;
+          let target = document.getElementById(id);
+          if (!target && state.submitted && state.reviewFilter !== 'all') {
+            state.reviewFilter = 'all';
+            renderTest();
+            target = document.getElementById(id);
+          }
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+
+      $('#sidebarStatusTitle').textContent = state.submitted ? 'Kết quả bài làm' : (state.retryOnlyIds ? 'Đang ôn câu sai' : 'Phiếu làm bài');
+      $('#sidebarScoreChip').textContent = state.submitted && res ? `${fmtScore(res.finalScore)} / 10` : 'Thang 10đ';
+      $('#btnSubmitTest').style.display = state.submitted ? 'none' : 'inline-flex';
+      $('#btnSubmitMobile').style.display = state.submitted ? 'none' : 'inline-flex';
+      updateProgress();
+    }
+
+    function renderResultBanner() {
+      const box = $('#resultContainer');
+      if (!state.submitted || !state.lastResult) {
+        box.style.display = 'none';
+        return;
+      }
+      const res = state.lastResult;
+      const circumference = 2 * Math.PI * 52;
+      const offset = circumference * (1 - Math.min(1, res.finalScore / 10));
+      let rank = 'Cần ôn kỹ lại nhé!';
+      let msg = 'Xem lại các câu sai bên dưới để nhớ chắc các mốc sự kiện và tư liệu.';
+      if (res.finalScore >= 9) { rank = 'Xuất sắc! 🏆'; msg = 'Bạn nắm cực kỳ chắc kiến thức Lịch sử 12 HK I.'; }
+      else if (res.finalScore >= 8) { rank = 'Giỏi! 💪'; msg = 'Rất ổn định, rà lại vài câu sai nhỏ là tự tin điểm tối đa.'; }
+      else if (res.finalScore >= 6.5) { rank = 'Khá 👍'; msg = 'Nền tảng tốt rồi, luyện thêm Phần II Đúng/Sai để kéo điểm thật nhanh.'; }
+      else if (res.finalScore >= 5) { rank = 'Đạt trung bình'; msg = 'Cố thêm một lượt ôn lại các câu sai là vượt mốc 7–8 ngay.'; }
+
+      const wrongCountMcq = QUIZ_DATA.mcq.filter(q => res.mcqDetail[q.id] && res.mcqDetail[q.id] !== 'correct').length;
+      const wrongCountTf = QUIZ_DATA.tf.filter(q => res.tfDetail[q.id] && res.tfDetail[q.id].status !== 'correct').length;
+      const hasWrong = (wrongCountMcq + wrongCountTf) > 0;
+
+      box.style.display = 'block';
+      box.innerHTML = `
+        <div class="result-card">
+          <div class="result-top">
+            <div class="score-ring-wrap">
+              <svg width="124" height="124" viewBox="0 0 124 124">
+                <circle class="score-ring-bg" cx="62" cy="62" r="52" stroke-width="10" fill="none"></circle>
+                <circle class="score-ring-fg" cx="62" cy="62" r="52" stroke-width="10" fill="none"
+                  stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" stroke-linecap="round"
+                  transform="rotate(-90 62 62)"></circle>
+              </svg>
+              <div class="score-center">
+                <div class="score-num mono">${fmtScore(res.finalScore)}</div>
+                <div class="score-max">/ 10 điểm</div>
+              </div>
+            </div>
+            <div class="result-summary">
+              <div class="result-rank">${rank}</div>
+              <p>${msg} <span class="mono" style="color:var(--text-muted);font-size:0.84rem;">(Thời gian: ${fmtTime(state.elapsedSeconds)})</span></p>
+              <div class="result-actions">
+                <div class="chip-group">
+                  <button class="chip ${state.reviewFilter === 'wrong' ? 'active' : ''}" data-rfilter="wrong" type="button">Chỉ câu sai (${wrongCountMcq + wrongCountTf})</button>
+                  <button class="chip ${state.reviewFilter === 'all' ? 'active' : ''}" data-rfilter="all" type="button">Xem tất cả</button>
+                  <button class="chip ${state.reviewFilter === 'correct' ? 'active' : ''}" data-rfilter="correct" type="button">Chỉ câu đúng</button>
+                </div>
+                ${hasWrong ? `<button class="btn btn-primary btn-sm" id="btnRetryWrong" type="button">↺ Làm lại câu sai</button>` : ''}
+                <button class="btn btn-outline btn-sm" id="btnResetFromResult" type="button">Làm đề mới</button>
+              </div>
+            </div>
+          </div>
+          <div class="breakdown-grid">
+            <div class="breakdown-box">
+              <div class="b-label">Phần I · Trắc nghiệm</div>
+              <div class="b-score mono">${fmtScore(res.p1Score)} / ${fmtScore(res.p1Max)}đ</div>
+              <div class="b-sub">Đúng ${res.mcqCorrect}/${res.mcqTotal} câu (chưa làm: ${res.mcqSkipped})</div>
+            </div>
+            <div class="breakdown-box">
+              <div class="b-label">Phần II · Đúng / Sai</div>
+              <div class="b-score mono">${fmtScore(res.p2Score)} / ${fmtScore(res.p2Max)}đ</div>
+              <div class="b-sub">Đúng ${res.tfItemsCorrect}/${res.tfItemsTotal} ý (${res.tfFull} câu trọn điểm)</div>
+            </div>
+            <div class="breakdown-box">
+              <div class="b-label">Cách tính điểm Đ/S</div>
+              <div class="b-score" style="font-size:0.95rem;">${state.tfScoring === 'graduated' ? 'Chuẩn GDPT 2018' : 'Chia đều 25%/ý'}</div>
+              <div class="b-sub">${state.tfScoring === 'graduated' ? '10% · 25% · 50% · 100%' : 'Mỗi ý đúng = 0,25đ'}</div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      $$('[data-rfilter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.reviewFilter = btn.dataset.rfilter;
+          renderResultBanner();
+          renderTest();
+        });
+      });
+      const retryBtn = $('#btnRetryWrong');
+      if (retryBtn) retryBtn.addEventListener('click', startRetryWrong);
+      $('#btnResetFromResult').addEventListener('click', () => confirmReset());
+    }
+
+    function renderTest() {
+      renderResultBanner();
+      const wrap = $('#testQuestionsWrap');
+      const sets = getActiveSets();
+      const res = state.submitted ? state.lastResult : null;
+      let html = '';
+
+      // Phần I
+      const mcqList = sets.mcq.filter(q => {
+        if (!res || state.reviewFilter === 'all') return true;
+        const st = res.mcqDetail[q.id];
+        return state.reviewFilter === 'wrong' ? st !== 'correct' : st === 'correct';
+      });
+
+      if (mcqList.length) {
+        html += `
+          <div class="section-block">
+            <div class="section-head">
+              <div class="section-title-group">
+                <div class="section-num">PHẦN I</div>
+                <div class="section-title">Câu trắc nghiệm nhiều phương án lựa chọn</div>
+              </div>
+              <div class="section-meta">${mcqList.length} câu</div>
+            </div>
+            <div class="q-list">
+              ${mcqList.map(q => {
+                const order = getOptOrder(q.id);
+                const pick = state.answers.mcq[q.id];
+                let cardCls = 'q-card';
+                let badgeHtml = '';
+                if (res) {
+                  const st = res.mcqDetail[q.id];
+                  if (st === 'correct') { cardCls += ' is-correct'; badgeHtml = `<span class="badge-status is-correct">✓ Đúng</span>`; }
+                  else if (st === 'skipped') { cardCls += ' is-wrong'; badgeHtml = `<span class="badge-status neutral">Chưa làm</span>`; }
+                  else { cardCls += ' is-wrong'; badgeHtml = `<span class="badge-status is-wrong">✗ Sai</span>`; }
+                }
+                const ansBtnPos = order.indexOf(q.answer);
+                return `
+                  <article class="${cardCls}" id="t-mcq-${q.id}">
+                    <div class="q-head">
+                      <span class="q-badge">Câu ${q.id}</span>
+                      ${badgeHtml}
+                    </div>
+                    <div class="q-text">${formatQuestionText(q)}</div>
+                    ${renderTable(q.table)}
+                    <div class="options-grid">
+                      ${order.map((origIdx, dispIdx) => {
+                        let oCls = 'opt';
+                        if (res) {
+                          if (origIdx === q.answer) oCls += ' correct';
+                          else if (origIdx === pick && pick !== q.answer) oCls += ' wrong';
+                        } else if (origIdx === pick) {
+                          oCls += ' selected';
+                        }
+                        return `
+                          <button type="button" class="${oCls}" data-mcq="${q.id}" data-opt="${origIdx}" ${res ? 'disabled' : ''}>
+                            <span class="opt-letter">${LETTERS[dispIdx]}</span>
+                            <span>${escapeHtml(q.options[origIdx])}</span>
+                          </button>
+                        `;
+                      }).join('')}
+                    </div>
+                    ${res ? `<div class="q-explain"><strong>Đáp án đúng: ${LETTERS[ansBtnPos]}.</strong> ${escapeHtml(q.explanation)}</div>` : ''}
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // Phần II
+      const tfList = sets.tf.filter(q => {
+        if (!res || state.reviewFilter === 'all') return true;
+        const info = res.tfDetail[q.id];
+        return state.reviewFilter === 'wrong' ? info.status !== 'correct' : info.status === 'correct';
+      });
+
+      if (tfList.length) {
+        html += `
+          <div class="section-block">
+            <div class="section-head">
+              <div class="section-title-group">
+                <div class="section-num">PHẦN II</div>
+                <div class="section-title">Câu trắc nghiệm đúng sai</div>
+              </div>
+              <div class="section-meta">${tfList.length} câu</div>
+            </div>
+            <div class="q-list">
+              ${tfList.map(q => {
+                const ans = state.answers.tf[q.id] || {};
+                let cardCls = 'q-card';
+                let badgeHtml = '';
+                if (res) {
+                  const info = res.tfDetail[q.id];
+                  if (info.status === 'correct') cardCls += ' is-correct';
+                  else if (info.status === 'partial') cardCls += ' is-partial';
+                  else cardCls += ' is-wrong';
+                  badgeHtml = `<span class="badge-status ${info.status === 'correct' ? 'is-correct' : (info.status === 'partial' ? 'is-partial' : 'is-wrong')}">${info.correct}/4 ý · +${fmtScore(info.pts)}đ</span>`;
+                }
+                return `
+                  <article class="${cardCls}" id="t-tf-${q.id}">
+                    <div class="q-head">
+                      <span class="q-badge">Câu ${q.id}</span>
+                      ${badgeHtml || `<span class="q-source" style="margin:0;">${escapeHtml(q.source)}</span>`}
+                    </div>
+                    <div class="q-passage"><div class="q-passage-text">${escapeHtml(q.passage)}</div><div class="q-source" style="margin-top:6px;">Nguồn: ${escapeHtml(q.source)}</div></div>
+                    <div class="tf-list">
+                      ${q.items.map(st => {
+                        const pick = ans[st.key];
+                        let tCls = 'tf-btn', fCls = 'tf-btn';
+                        if (res) {
+                          if (st.answer === true) tCls += ' sel-true';
+                          else if (pick === true) tCls += ' wrong';
+                          if (st.answer === false) fCls += ' sel-false';
+                          else if (pick === false) fCls += ' wrong';
+                        } else {
+                          if (pick === true) tCls += ' sel-true';
+                          if (pick === false) fCls += ' sel-false';
+                        }
+                        return `
+                          <div class="tf-row-wrap">
+                            <div class="tf-row">
+                              <div class="tf-stmt"><span class="tf-label">${st.key})</span>${escapeHtml(st.text)}</div>
+                              <div class="tf-actions">
+                                <button type="button" class="${tCls}" data-tf="${q.id}" data-key="${st.key}" data-val="true" ${res ? 'disabled' : ''}>Đúng</button>
+                                <button type="button" class="${fCls}" data-tf="${q.id}" data-key="${st.key}" data-val="false" ${res ? 'disabled' : ''}>Sai</button>
+                              </div>
+                            </div>
+                            ${res ? `<div class="tf-explain ${st.answer ? 'exp-true' : 'exp-false'}"><strong>${st.answer ? 'Đúng' : 'Sai'}</strong>${pick === undefined ? ' (chưa chọn)' : (pick === st.answer ? ' ✓' : ' ✗')} — ${escapeHtml(st.explanation)}</div>` : ''}
+                          </div>
+                        `;
+                      }).join('')}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (!html) {
+        html = `<div class="empty-state">🎉 Không có câu nào trong bộ lọc hiện tại.</div>`;
+      }
+
+      wrap.innerHTML = html;
+
+      wrap.querySelectorAll('[data-mcq]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (state.submitted) return;
+          const qid = Number(btn.dataset.mcq);
+          const optIdx = Number(btn.dataset.opt);
+          state.answers.mcq[qid] = optIdx;
+          const card = document.getElementById(`t-mcq-${qid}`);
+          card.querySelectorAll('[data-mcq]').forEach(b => b.classList.toggle('selected', Number(b.dataset.opt) === optIdx));
+          saveState();
+          renderSidebar();
+        });
+      });
+
+      wrap.querySelectorAll('[data-tf]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (state.submitted) return;
+          const qid = Number(btn.dataset.tf);
+          const key = btn.dataset.key;
+          const val = btn.dataset.val === 'true';
+          if (!state.answers.tf[qid]) state.answers.tf[qid] = {};
+          state.answers.tf[qid][key] = val;
+          const row = btn.closest('.tf-row');
+          row.querySelector('[data-val="true"]').classList.toggle('sel-true', val === true);
+          row.querySelector('[data-val="false"]').classList.toggle('sel-false', val === false);
+          saveState();
+          renderSidebar();
+        });
+      });
+
+      renderSidebar();
+    }
+
+    function stopTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = null;
+      state.timerRunning = false;
+    }
+
+    function updateTimerUI() {
+      const el = $('#timerDisplay');
+      const mob = $('#mobileTimerText');
+      if (!state.timerRunning && state.elapsedSeconds === 0) {
+        el.style.display = 'none';
+        mob.style.display = 'none';
+        return;
+      }
+      el.style.display = 'flex';
+      mob.style.display = 'inline';
+      const val = state.timerTotalSeconds > 0 ? fmtTime(state.timerRemaining) : fmtTime(state.elapsedSeconds);
+      el.textContent = val;
+      mob.textContent = '⏱ ' + val;
+      el.classList.toggle('urgent', state.timerTotalSeconds > 0 && state.timerRemaining <= 180);
+    }
+
+    function startTimer() {
+      stopTimer();
+      const mins = Number($('#timerSelect').value || 0);
+      state.timerTotalSeconds = mins * 60;
+      state.timerRemaining = state.timerTotalSeconds;
+      state.elapsedSeconds = 0;
+      state.timerRunning = true;
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (!state.timerRunning || state.submitted) {
+          stopTimer();
+          return;
+        }
+        state.elapsedSeconds++;
+        if (state.timerTotalSeconds > 0) {
+          state.timerRemaining = Math.max(0, state.timerRemaining - 1);
+          if (state.timerRemaining === 0) {
+            updateTimerUI();
+            doSubmit();
+            showToast('Hết giờ! Hệ thống đã tự động nộp bài.');
+            return;
+          }
+        }
+        updateTimerUI();
+        if (state.elapsedSeconds % 10 === 0) saveState();
+      }, 1000);
+      showToast(mins > 0 ? `Đã bật đếm ngược ${mins} phút` : 'Đã bật bấm giờ');
+    }
+
+    function doSubmit() {
+      stopTimer();
+      state.submitted = true;
+      state.lastResult = evaluateTest();
+      state.reviewFilter = 'wrong';
+      saveState();
+      renderTest();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (state.lastResult.finalScore >= 8.0) fireConfetti();
+      showToast(`Đã chấm xong: ${fmtScore(state.lastResult.finalScore)} / 10 điểm`);
+    }
+
+    function handleSubmitClick() {
+      const sets = getActiveSets();
+      let left = 0;
+      for (const q of sets.mcq) if (state.answers.mcq[q.id] === undefined) left++;
+      for (const q of sets.tf) {
+        const ans = state.answers.tf[q.id] || {};
+        if (q.items.some(st => ans[st.key] !== true && ans[st.key] !== false)) left++;
+      }
+      if (left > 0) {
+        openModal('Xác nhận nộp bài?', `Bạn còn ${left} câu chưa hoàn thành. Vẫn nộp bài để chấm điểm ngay?`, doSubmit);
+      } else {
+        doSubmit();
+      }
+    }
+
+    function startRetryWrong() {
+      const res = state.lastResult;
+      if (!res) return;
+      const wrongMcqIds = QUIZ_DATA.mcq.filter(q => res.mcqDetail[q.id] && res.mcqDetail[q.id] !== 'correct').map(q => q.id);
+      const wrongTfIds = QUIZ_DATA.tf.filter(q => res.tfDetail[q.id] && res.tfDetail[q.id].status !== 'correct').map(q => q.id);
+      if (!wrongMcqIds.length && !wrongTfIds.length) {
+        showToast('Không còn câu sai nào để làm lại!');
+        return;
+      }
+      state.retryOnlyIds = { mcq: wrongMcqIds, tf: wrongTfIds };
+      wrongMcqIds.forEach(id => delete state.answers.mcq[id]);
+      wrongTfIds.forEach(id => delete state.answers.tf[id]);
+      state.submitted = false;
+      state.lastResult = null;
+      state.reviewFilter = 'wrong';
+      saveState();
+      renderTest();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast(`Đang ôn lại ${wrongMcqIds.length} câu P.I và ${wrongTfIds.length} câu P.II`);
+    }
+
+    function resetTestAll() {
+      stopTimer();
+      state.answers = { mcq: {}, tf: {} };
+      state.optOrders = {};
+      state.submitted = false;
+      state.retryOnlyIds = null;
+      state.lastResult = null;
+      state.reviewFilter = 'wrong';
+      state.elapsedSeconds = 0;
+      state.timerRemaining = 0;
+      updateTimerUI();
+      saveState();
+      renderTest();
+      showToast('Đã làm mới toàn bộ bài test!');
+    }
+
+    function confirmReset() {
+      openModal('Làm lại từ đầu?', 'Toàn bộ đáp án hiện tại sẽ bị xóa để bạn làm lại trọn vẹn 46 câu.', resetTestAll);
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      $('#tabOutline').classList.toggle('active', tab === 'outline');
+      $('#tabOutline').setAttribute('aria-selected', tab === 'outline');
+      $('#tabTest').classList.toggle('active', tab === 'test');
+      $('#tabTest').setAttribute('aria-selected', tab === 'test');
+      $('#viewOutline').classList.toggle('active', tab === 'outline');
+      $('#viewTest').classList.toggle('active', tab === 'test');
+      $('#mobileSubmitBar').classList.toggle('active', tab === 'test' && !state.submitted);
+      if (tab === 'test') renderTest();
+      else renderOutline();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Boot
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      $('#tfScoringSelect').value = state.tfScoring;
+      $('#shuffleOptsCheck').checked = state.shuffleOpts;
+
+      renderQuickKey();
+      renderOutline();
+      renderTest();
+
+      // Tabs
+      $('#tabOutline').addEventListener('click', () => switchTab('outline'));
+      $('#tabTest').addEventListener('click', () => switchTab('test'));
+      $('#brandHome').addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Collapsibles
+      $('#quickKeyToggle').addEventListener('click', () => {
+        const body = $('#quickKeyBody');
+        const open = body.classList.toggle('open');
+        $('#quickKeyToggle').setAttribute('aria-expanded', open);
+        $('#quickKeyArrow').textContent = open ? '▲' : '▼';
+      });
+      $('#cheatSheetToggle').addEventListener('click', () => {
+        const body = $('#cheatSheetBody');
+        const open = body.classList.toggle('open');
+        $('#cheatSheetToggle').setAttribute('aria-expanded', open);
+        $('#cheatSheetArrow').textContent = open ? '▲' : '▼';
+      });
+
+      // Outline controls
+      $('#outlineSearch').addEventListener('input', (e) => {
+        state.outlineQuery = e.target.value;
+        renderOutline();
+      });
+      $$('#outlineFilters .chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.outlineFilter = btn.dataset.filter;
+          $$('#outlineFilters .chip').forEach(b => b.classList.toggle('active', b === btn));
+          renderOutline();
+        });
+      });
+      $('#btnToggleOutlineAns').addEventListener('click', (e) => {
+        state.hideOutlineAns = !state.hideOutlineAns;
+        e.currentTarget.textContent = state.hideOutlineAns ? '👁 Hiện lại đáp án' : '👁 Ẩn đáp án để tự dò';
+        renderOutline();
+      });
+
+      // Test controls
+      $('#tfScoringSelect').addEventListener('change', (e) => {
+        state.tfScoring = e.target.value;
+        if (state.submitted) state.lastResult = evaluateTest();
+        saveState();
+        renderTest();
+      });
+      $('#shuffleOptsCheck').addEventListener('change', (e) => {
+        state.shuffleOpts = e.target.checked;
+        if (!state.shuffleOpts) state.optOrders = {};
+        saveState();
+        renderTest();
+      });
+      $('#btnStartTimer').addEventListener('click', startTimer);
+      $('#btnSubmitTest').addEventListener('click', handleSubmitClick);
+      $('#btnSubmitMobile').addEventListener('click', handleSubmitClick);
+      $('#btnResetTest').addEventListener('click', confirmReset);
+
+      // Topbar actions
+      $('#btnPrint').addEventListener('click', () => window.print());
+      $('#btnTheme').addEventListener('click', () => {
+        const dark = !document.documentElement.classList.contains('dark');
+        applyTheme(dark);
+        localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light');
+      });
+
+      // Modal
+      $('#modalCancel').addEventListener('click', closeModal);
+      $('#confirmModal').addEventListener('click', (e) => { if (e.target === $('#confirmModal')) closeModal(); });
+      $('#modalConfirm').addEventListener('click', () => {
+        const fn = pendingModalAction;
+        closeModal();
+        if (fn) fn();
+      });
+
+      // Back to top
+      window.addEventListener('scroll', () => {
+        $('#fabTop').classList.toggle('show', window.scrollY > 360);
+      });
+      $('#fabTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    });
+  </script>
+</body>
+</html>
